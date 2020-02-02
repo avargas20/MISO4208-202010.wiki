@@ -1,1 +1,1 @@
-uso de la appa
+Silectric es una aplicación Android usada para calcular el costo en moneda por el uso de dispositivos electrónicos de un hogar
