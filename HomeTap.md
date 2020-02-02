@@ -1,3 +1,0 @@
-## Descripción 
-## Funcionalidades 
-## Pruebas exploratorias
