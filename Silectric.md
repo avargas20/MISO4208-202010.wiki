@@ -8,4 +8,4 @@ La aplicación no requiere permisos especiales, un poco de su descripción se pu
 
 La aplicación está alojada en un repositorio público en la siguiente dirección:
 
-`https://drive.google.com/file/d/1Y7rbrMM_2H-shVPnvf8OYoP41ylMC31k/view?usp=sharing`
+[https://github.com/hoihei/Silectric](https://github.com/hoihei/Silectric)
