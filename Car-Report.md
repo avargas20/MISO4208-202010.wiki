@@ -10,4 +10,5 @@ La aplicación está alojada en un repositorio público en la siguiente direcci�
 
 ## Setup e instalación
 Para correr la aplicación se requiere clonar el repositorio y ejecutar el comando:
+
 `gradle assembleFullRelease`
