@@ -12,3 +12,9 @@ La aplicación está alojada en un repositorio público en la siguiente direcci�
 Para correr la aplicación se requiere clonar el repositorio y ejecutar el comando:
 
 `gradle assembleFullRelease`
+
+## Pruebas exploratorias
+
+Se descarga el código fuente y se estabiliza la aplicación usando Android Studio
+
+![](https://github.com/avargas20/MISO4208-202010/blob/master/static/carreport.png)
