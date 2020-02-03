@@ -4,4 +4,4 @@
 
 ### Sprint 1
 
-* [Bitácora](https://github.com/avargas20/MISO4208-202010/wiki/Bitacora)
+* [Bitácora](https://github.com/avargas20/MISO4208-202010/wiki/Bit%C3%A1cora)
