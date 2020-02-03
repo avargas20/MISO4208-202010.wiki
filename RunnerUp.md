@@ -7,6 +7,8 @@ Permite registrar transacciones sobre la marcha y luego importar los datos a Gnu
 ## Funcionalidades 
 
 ### Cuentas
+
+Las 
 ### Transacciones
 ### Reportes
 
