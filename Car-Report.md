@@ -21,4 +21,4 @@ Se descarga el código fuente y se estabiliza la aplicación usando Android Stud
 
 Navegación dentro de la app:
 
-![](https://github.com/avargas20/MISO4208-202010/blob/master/static/carreport_1.png) ![](https://github.com/avargas20/MISO4208-202010/blob/master/static/carreport_2.png) ![](https://github.com/avargas20/MISO4208-202010/blob/master/static/carreport_3.png)
+![](https://github.com/avargas20/MISO4208-202010/blob/master/static/carreport_1.png)
