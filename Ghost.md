@@ -21,10 +21,22 @@ La aplicación está alojada en un repositorio público en la siguiente direcci�
 
 ## Pruebas exploratorias
 
-Se descarga el código fuente
+Se descarga el código fuente de gitHub y se visualiza en Visual Studio Code
 
-![](https://github.com/avargas20/MISO4208-202010/blob/master/static/)
+![](https://github.com/avargas20/MISO4208-202010/blob/master/static/code_ghost.jpg)
 
 Navegación dentro de la aplicación:
 
-![](https://github.com/avargas20/MISO4208-202010/blob/master/static/)
+![](https://github.com/avargas20/MISO4208-202010/blob/master/static/registro_ghost.jpg)
+
+![](https://github.com/avargas20/MISO4208-202010/blob/master/static/invitar_ghost.jpg)
+
+![](https://github.com/avargas20/MISO4208-202010/blob/master/static/principal_ghost.jpg)
+
+![](https://github.com/avargas20/MISO4208-202010/blob/master/static/post_ghost.jpg)
+
+![](https://github.com/avargas20/MISO4208-202010/blob/master/static/pages_ghost.jpg)
+
+![](https://github.com/avargas20/MISO4208-202010/blob/master/static/tags_ghost.jpg)
+
+![](https://github.com/avargas20/MISO4208-202010/blob/master/static/staff_ghost.jpg)
