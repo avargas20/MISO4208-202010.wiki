@@ -1,4 +1,4 @@
-Car Report es una aplicación que permite administrar los costos de un vehiculo o crear recordatorios basados en el uso de el, como por ejemplo inspecciones periódicas o mantenimientos y presentarlos en reportes amigables. Permite la sincronización con Dropbox y Google Drive
+Car Report es una aplicación Android que permite administrar los costos de un vehiculo o crear recordatorios basados en el uso de el, como por ejemplo inspecciones periódicas o mantenimientos y presentarlos en reportes amigables. Permite la sincronización con Dropbox y Google Drive
 
 La aplicación se encuentra disponible en [Google Play Store](https://play.google.com/store/apps/details?id=me.kuehle.carreport) y tambien en [F-Droid](https://f-droid.org/packages/me.kuehle.carreport/) con la salvedad que en este ultimo no se ha implementado aun la sincronizacion con Google Drive
 
