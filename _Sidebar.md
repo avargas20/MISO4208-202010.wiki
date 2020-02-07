@@ -7,7 +7,7 @@
 
 ### Aplicaciones escogidas
 * [Car report (Móvil)](https://github.com/avargas20/MISO4208-202010/wiki/Car-Report)
-* [Runner Up (Móvil)](https://github.com/avargas20/MISO4208-202010/wiki/RunnerUp)
+* [Runner Up (Móvil)](https://github.com/avargas20/MISO4208-202010/wiki/Runner-Up)
 * [Ghost (Web)](https://github.com/avargas20/MISO4208-202010/wiki/Ghost)
 
 ### Setup de aplicaciones y ambiente
