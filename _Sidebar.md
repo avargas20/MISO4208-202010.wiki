@@ -6,9 +6,9 @@
 ## Micro Sprint 1
 
 ### Aplicaciones escogidas y exploración
-* [Car report](https://github.com/avargas20/MISO4208-202010/wiki/Car-Report)
-* [Runner Up](https://github.com/avargas20/MISO4208-202010/wiki/RunnerUp)
-* [Ghost](https://github.com/avargas20/MISO4208-202010/wiki/Ghost)
+* [Car report (Móvil)](https://github.com/avargas20/MISO4208-202010/wiki/Car-Report)
+* [Runner Up (Móvil)](https://github.com/avargas20/MISO4208-202010/wiki/RunnerUp)
+* [Ghost (Web)](https://github.com/avargas20/MISO4208-202010/wiki/Ghost)
 
 ***
 
