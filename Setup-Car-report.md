@@ -4,7 +4,8 @@ La aplicación está alojada en un repositorio público en la siguiente direcci�
 
 > https://bitbucket.org/frigus02/car-report/src/master/
 
-## Setup e instalación
+## Instalación y configuración
+
 Para correr la aplicación se requiere clonar el repositorio y ejecutar el comando:
 
 `gradle assembleFullRelease`
