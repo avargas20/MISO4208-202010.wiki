@@ -11,7 +11,7 @@
 * [Ghost (Web)](https://github.com/avargas20/MISO4208-202010/wiki/Ghost)
 
 ### Setup de aplicaciones y ambiente
-* [Car report (Móvil)]()
+* [Car report (Móvil)](https://github.com/avargas20/MISO4208-202010/wiki/Setup-Car-report)
 * [Runner Up (Móvil)]()
 * [Ghost (Web)]()
 
