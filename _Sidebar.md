@@ -10,6 +10,16 @@
 * [Runner Up (Móvil)](https://github.com/avargas20/MISO4208-202010/wiki/RunnerUp)
 * [Ghost (Web)](https://github.com/avargas20/MISO4208-202010/wiki/Ghost)
 
+### Setup de aplicaciones y ambiente
+* [Car report (Móvil)]()
+* [Runner Up (Móvil)]()
+* [Ghost (Web)]()
+
+### Pruebas exploratorias
+* [Car report (Móvil)]()
+* [Runner Up (Móvil)]()
+* [Ghost (Web)]()
+
 ***
 
 ## Micro Sprint 2
