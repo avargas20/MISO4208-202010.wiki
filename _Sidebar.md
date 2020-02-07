@@ -25,9 +25,9 @@
 ## Micro Sprint 2
 
 ### Estrategia de pruebas
-* [Estrategia de pruebas para Car report]()
-* [Estrategia de pruebas para Runner Up]()
-* [Estrategia de pruebas para Ghost]()
+* [Car report (Móvil)]()
+* [Runner Up (Móvil)]()
+* [Ghost (Web)]()
 
 ### Arquitectura de la solución
 * [Modelo de componentes]()
