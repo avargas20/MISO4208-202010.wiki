@@ -15,4 +15,19 @@
 
 ***
 
+## Micro Sprint 2
 
+### Estrategia de pruebas
+* [Estrategia de pruebas para Car report]()
+* [Estrategia de pruebas para Runner Up]()
+* [Estrategia de pruebas para Ghost]()
+
+### Arquitectura de la solución
+* [Modelo de componentes]()
+* [Modelo de despliegue]()
+* [Modelo de datos]()
+
+### Tegnologías a usar
+
+
+***
