@@ -1,7 +1,8 @@
-# Welcome to the MISO4208-202010 wiki!
-### Curso pruebas automáticas 2020-1 (MISO-4208)
+# Bienvenidos!
 
-Estudiantes
+Esta wiki servirá de apoyo en la documentación de las actividades llevadas a cabo para el desarrollo del proyecto del curso de Pruebas Automáticas (MISO4208-202010).
+
+Nuestro equipo:
 
 * Nicolas Lema
 * Adriana Vargas
