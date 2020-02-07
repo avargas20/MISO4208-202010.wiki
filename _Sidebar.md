@@ -16,7 +16,7 @@
 * [Ghost (Web)]()
 
 ### Pruebas exploratorias
-* [Car report (Móvil)]()
+* [Car report (Móvil)](https://github.com/avargas20/MISO4208-202010/wiki/Pruebas-exploratorias-Car-Report)
 * [Runner Up (Móvil)]()
 * [Ghost (Web)]()
 
