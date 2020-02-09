@@ -30,7 +30,7 @@ Aplicación de enciclopedia libre colaborativa para dispositivos móviles que co
 
 
 ## Posibles herramientas a usar
-Aún sin determinar
+*Aún sin determinar, ya que el software es de tipo móvil.
 
 # Objetivos del proceso de pruebas.
 
@@ -62,4 +62,4 @@ Pantallas asociadas a esa funcionalidad:
 ## 3. Contribución
 * Guardar una página.
 * Eliminar una página.
-* Agragar la mísma página 2 veces.
+* Agragar la misma página 2 veces.
