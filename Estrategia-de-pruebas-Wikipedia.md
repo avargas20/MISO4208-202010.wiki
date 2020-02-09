@@ -10,41 +10,54 @@
 | Actividad                                                                                         | Tiempo invertido (horas) |
 |---------------------------------------------------------------------------------------------------|--------------------------|
 | Configurar ambiente de desarrollo (Android Studio) y estabilizar aplicación | 3                        |
-| Análisis del código de la aplicación                                                              | 2                        |
-| Probar la funcionalidad y características de la aplicación                                       | 1                        |
-| Seleccionar características "core"                                             | 0.5                      |
-| Documentación en la wiki de las características "core" que serán probadas                         | 3                        |
+| Analizar el código de la aplicación                                                              | 2                        |
+| Probar funcionalidad y características de la aplicación                                       | 1                        |
+| Seleccionar características core                                             | 1                      |
+| Documentar los resultados                         | 3                        |
 
 
 ## Infraestructura disponible
+* Computador IMac
+
+| SO         | macOS Mojave                   |
+|------------|--------------------------------|
+| Versión    | 10.14.6                        |
+| Procesador | 1,6 GHz Intel Core i5          |
+| Memoria    | 8 GB 1867 MHz DDR3             |
+| Gráficos   | Intel HD Graphics 6000 1536 MB |
+
+* Emulador de celular Pixel 2 API 29
 
 
 ## Posibles herramientas a usar
-* Cypress
-* Protractor
+Aún sin determinar
 
 # Objetivos del proceso de pruebas.
-
+Los objetivos del proceso de pruebas tienen como fin probar las principales características funcionales mencionadas en este plan para encontrar la mayor cantidad de defectos posibles.
 
 # Funcionalidades a probar
 Se han identificado los siguientes grupos de características para ser probados en la aplicación:
 
-Autenticación
+## 1. Autenticación en la aplicación
 * Ingresar con una cuenta válida
 * Ingresar con una cuenta inválida
 * Salir
 
-Búsqueda
+Pantallas asociadas a esa funcionalidad:
+
+
+***
+
+## 2. Búsqueda de artículos
 * Buscar algo que exista.
 * Buscar algo que no exista.
 
-Contribución
+Pantallas asociadas a esa funcionalidad:
+
+
+***
+
+## 3. Contribución
 * Guardar una página.
 * Eliminar una página.
 * Agragar la mísma página 2 veces.
-
-# Tipos y niveles de pruebas a realizar
-
-* Pruebas exploratorias manuales: se realizarán por cada uno de los integrantes del equipo con un navegador de internet diferente y sobre diferentes dispositivos móviles cada uno con sistema operativo Android.
-
-* Pruebas end-to-end automáticas: luego de configurar el ambiente de desarrollo para cada una de las aplicaciones todos los integrantes del equipo
