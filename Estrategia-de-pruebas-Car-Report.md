@@ -1,7 +1,7 @@
 ## Pruebas realizadas
 Para la aplicación móvil Car Report se realizaron pruebas manuales para entender la aplicación, a partir de estas pudimos identificar los siguientes grupos de "features" a probar, así como los pasos para realizarlos:
 
-1. Agregar un nuevo vehiculo, acciones a probar:
+### 1. Agregar un nuevo vehiculo, acciones a probar:
 * 1. Indicar nombre
 * 2. Indicar color para identificarlo dentro de la app
 * 3. Indicar kilometraje inicial
@@ -12,7 +12,7 @@ Pantallas asociadas a esta funcionalidad:
 ![](https://github.com/avargas20/MISO4208-202010/blob/master/static/carreport-agregarvehiculo.png)
 
 
-2. Agregar un nuevo evento del vehiculo, acciones a probar:
+### 2. Agregar un nuevo evento del vehiculo, acciones a probar:
 * 1. Agregar un ingreso
 * 2. Agregar un gasto
 * 3. Agregar reporte de combustible
@@ -22,7 +22,7 @@ Pantallas asociadas a esta funcionalidad
 ![](https://github.com/avargas20/MISO4208-202010/blob/master/static/carreport-agregarevento.png)
 
 
-3. Visualización de reportes, acciones a probar:
+### 3. Visualización de reportes, acciones a probar:
 * 1. Visualizar reporte de consumo de combustible
 * 2. Visualizar reporte de precio invertido en combustible
 * 3. Visualizar reporte de distancia recorrida
