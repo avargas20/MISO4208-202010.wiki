@@ -17,7 +17,7 @@
 
 ### Pruebas exploratorias
 * [Car report (Móvil)](https://github.com/avargas20/MISO4208-202010/wiki/Pruebas-exploratorias-Car-Report)
-* [Wikipedia (Móvil)]()
+* [Wikipedia (Móvil)](https://github.com/avargas20/MISO4208-202010/wiki/Wikipedia---Pruebas-Exploratorias)
 * [Ghost (Web)](https://github.com/avargas20/MISO4208-202010/wiki/Pruebas-exploratorias-Ghost)
 
 ***
