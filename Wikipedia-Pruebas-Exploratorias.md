@@ -1,6 +1,4 @@
-Se realizaron pruebas exploratorias de funcionalidades básicas con el fin de detectar defectos en la aplicación:
-
-## Funcionalidades:
+Se realizaron pruebas exploratorias a las siguientes funcionalidades de la aplicación:
 
 ### Ingresar a la app
 
