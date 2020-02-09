@@ -7,17 +7,17 @@
 
 ### Aplicaciones escogidas
 * [Car report (Móvil)](https://github.com/avargas20/MISO4208-202010/wiki/Car-Report)
-* [Runner Up (Móvil)](https://github.com/avargas20/MISO4208-202010/wiki/Runner-Up)
+* [Wikipedia (Móvil)](https://github.com/avargas20/MISO4208-202010/wiki/Runner-Up)
 * [Ghost (Web)](https://github.com/avargas20/MISO4208-202010/wiki/Ghost)
 
 ### Setup de aplicaciones y ambiente
 * [Car report (Móvil)](https://github.com/avargas20/MISO4208-202010/wiki/Setup-Car-report)
-* [Runner Up (Móvil)]()
+* [Wikipedia (Móvil)]()
 * [Ghost (Web)](https://github.com/avargas20/MISO4208-202010/wiki/Setup-Ghost)
 
 ### Pruebas exploratorias
 * [Car report (Móvil)](https://github.com/avargas20/MISO4208-202010/wiki/Pruebas-exploratorias-Car-Report)
-* [Runner Up (Móvil)]()
+* [Wikipedia (Móvil)]()
 * [Ghost (Web)](https://github.com/avargas20/MISO4208-202010/wiki/Pruebas-exploratorias-Ghost)
 
 ***
@@ -26,7 +26,7 @@
 
 ### Estrategia de pruebas
 * [Car report (Móvil)](https://github.com/avargas20/MISO4208-202010/wiki/Estrategia-de-pruebas-Car-Report)
-* [Runner Up (Móvil)]()
+* [Wikipedia (Móvil)]()
 * [Ghost (Web)]()
 
 ### Arquitectura de la solución
