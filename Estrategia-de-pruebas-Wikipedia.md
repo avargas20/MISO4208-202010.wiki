@@ -1,6 +1,6 @@
 # Descripción de la app bajo pruebas
 
-
+Aplicación de enciclopedia libre colaborativa para dispositivos móviles que corren bajo el sistema operativo Android
 
 # Contexto de ejecución del proceso de pruebas
 ## Presupuesto de pruebas
@@ -33,7 +33,9 @@
 Aún sin determinar
 
 # Objetivos del proceso de pruebas.
-Los objetivos del proceso de pruebas tienen como fin probar las principales características funcionales mencionadas en este plan para encontrar la mayor cantidad de defectos posibles.
+
+* Entender el funcionamiento de la aplicación a nivel de programación y experiencia de usuario.
+* Probar las principales características funcionales e identificar los posibles fallos.
 
 # Funcionalidades a probar
 Se han identificado los siguientes grupos de características para ser probados en la aplicación:
