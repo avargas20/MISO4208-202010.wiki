@@ -23,10 +23,21 @@ Se realizarán también pruebas funcionales con el fin de probar las diferentes 
 
 # Funcionalidades a probar
 Para la aplicación web Ghost se identifican los siguientes grupos de características que deben serán probados:
-
-# Tipos y niveles de pruebas a realizar
-de acuerdo con los elementos anteriores descritos en la estrategia
-
+* Creación de cuenta
+* Login
+* Logout
+* Crear Post
+* Publicar Post
+* Actualizar Post
+* Deshacer Post
+* Crear Página
+* Publicar Página
+* Actualizar Página
+* Deshacer Página
+* Crear Tag
+* Borrar Tag
+* Filtrar Post por Tag
+* Filtar Post por Autor
 
 
 
