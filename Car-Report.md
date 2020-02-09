@@ -13,5 +13,6 @@ La aplicación se encuentra disponible en [Google Play Store](https://play.googl
 
 Imágenes de la aplicación 
 
+![](https://github.com/avargas20/MISO4208-202010/blob/master/static/carreport-aplicaciones_escogidas.png)
  
 
