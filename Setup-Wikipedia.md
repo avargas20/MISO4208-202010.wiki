@@ -11,4 +11,4 @@ gradle assembleFullRelease
 
 Una vez descargado el código fuente se despliega la aplicación usando Android Studio:
 
-![](https://github.com/avargas20/MISO4208-202010/blob/master/static/wikipedia.png)
+![](https://github.com/avargas20/MISO4208-202010/blob/master/static/Wikipedia.png)
