@@ -1,6 +1,10 @@
+# Descripción de la app bajo pruebas
+Car Report es una aplicación Android que permite administrar los costos de un vehiculo o crear recordatorios basados en el uso de este, como por ejemplo inspecciones periódicas o mantenimientos y presentarlos en reportes amigables. Permite la sincronización con Dropbox y Google Drive.
 
-## Contexto de ejecución de las pruebas
-### Tiempos invertidos
+# Contexto de ejecución de las pruebas
+## Presupuesto de pruebas
+* **Recurso Humano:** 4 ingenieros.
+* **Tiempo:**
 Los tiempos invertidos y el detalle de cada actividad fueron los siguientes:
 
 | Actividad                                                                                         | Tiempo invertido (horas) |
@@ -12,19 +16,35 @@ Los tiempos invertidos y el detalle de cada actividad fueron los siguientes:
 | Seleccionar características "core" que serán probadas                                             | 0.5                      |
 | Documentación en la wiki de las características "core" que serán probadas                         | 3                        |
 
-### Recursos del equipo
-* Computador Windows 10 Home Edition
+## Infraestructura disponible
+Para las pruebas de esta aplicación se cuenta con un PC de las siguientes características:
+* Operating System: Windows 10 Home 64-bit (10.0, Build 18363) (18362.19h1_release.190318-1202)
+* Language: English (Regional Setting: English)
+* System Manufacturer: Acer
+* System Model: Predator PH315-51
+* BIOS: V1.19 (type: UEFI)
+* Processor: Intel(R) Core(TM) i7-8750H CPU @ 2.20GHz (12 CPUs), ~2.2GHz
+* Memory: 16384MB RAM
+* Available OS Memory: 16226MB RAM
+
+En este se instalarán emuladores de Android para realizar las pruebas, teniendo como principal:
+
 * Emulador de celular Pixel 2 API 29
+
+## Posibles herramientas a usar
+Las herramientas para probar las apps móviles aún se encuentran en determinación
+
+# Objetivos del proceso de pruebas
+Los objetivos del proceso de pruebas tienen como fin probar las principales características funcionales mencionadas en este plan para encontrar la mayor cantidad de defectos posibles
 
 ### Tiempos asignados al proyecto
 * 4 horas dedicadas de uno de los integrantes del equipo
 
-### Objetivos
-Los objetivos del proceso de pruebas tienen como fin probar las principales características funcionales mencionadas en este plan para encontrar la mayor cantidad de defectos posibles
 
 
 
-## Pruebas realizadas
+
+# Funcionalidades a probar
 Para la aplicación móvil Car Report se realizaron pruebas manuales para entender la aplicación, a partir de estas pudimos identificar los siguientes grupos de "features" a probar, así como los pasos para realizarlos:
 
 ### 1. Agregar un nuevo vehiculo, acciones a probar:
