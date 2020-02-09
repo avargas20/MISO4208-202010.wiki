@@ -44,4 +44,13 @@ Los tiempos invertidos y el detalle de cada actividad fueron los siguientes:
 | Seleccionar características "core" que serán probadas                                             | 0.5                      |
 | Documentación en la wiki de las características "core" que serán probadas                         | 3                        |
 
+### Recursos del equipo
+* Computador Windows 10 Home Edition
+* Emulador de celular Pixel 2 API 29
+
+### Tiempos asignados al proyecto
+* 4 horas dedicadas de uno de los integrantes del equipo
+
+### Objetivos
+Los objetivos del proceso de pruebas tienen como fin probar las principales características funcionales mencionadas en este plan para encontrar la mayor cantidad de defectos posibles
 
