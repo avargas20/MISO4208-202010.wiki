@@ -1,6 +1,8 @@
 # Descripción de la app bajo pruebas
 
-Aplicación de enciclopedia libre colaborativa para dispositivos móviles que corren bajo el sistema operativo Android
+Wikipedia es una aplicación de enciclopedia libre colaborativa para dispositivos móviles que corren bajo el sistema operativo Android o IOS. 
+
+En este caso se tendrá en cuenta la aplicación disponible para Android. [Ver repositorio](https://github.com/Wikimedia/apps-Android-Wikipedia).
 
 # Contexto de ejecución del proceso de pruebas
 ## Presupuesto de pruebas
@@ -30,11 +32,11 @@ Aplicación de enciclopedia libre colaborativa para dispositivos móviles que co
 
 
 ## Posibles herramientas a usar
-*Aún sin determinar, ya que el software es de tipo móvil.
+Aún sin determinar, ya que el software es de tipo móvil.
 
 # Objetivos del proceso de pruebas.
 
-* Entender el funcionamiento de la aplicación a nivel de programación y experiencia de usuario.
+* Entender el funcionamiento de la aplicación a nivel funcional y de programación.
 * Probar las principales características funcionales e identificar los posibles fallos.
 
 # Funcionalidades a probar
@@ -62,4 +64,4 @@ Pantallas asociadas a esa funcionalidad:
 ## 3. Contribución
 * Guardar una página.
 * Eliminar una página.
-* Agragar la misma página 2 veces.
+* Agragar la mísma página 2 veces.
