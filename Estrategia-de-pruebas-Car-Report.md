@@ -32,7 +32,8 @@ Pantallas asociadas a esta funcionalidad
 
 ![](https://github.com/avargas20/MISO4208-202010/blob/master/static/carreport-verreportes.png)
 
-## Tiempos invertidos
+## Contexto de ejecución de las pruebas
+### Tiempos invertidos
 Los tiempos invertidos y el detalle de cada actividad fueron los siguientes:
 
 | Actividad                                                                                         | Tiempo invertido (horas) |
