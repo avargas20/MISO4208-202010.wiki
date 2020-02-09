@@ -1,3 +1,4 @@
+Se realizan pruebas básicas de navegabilidad dentro de la aplicación, evidenciando los principales "features" con los que cuenta la app.
 
 Navegación dentro de la app:
 
