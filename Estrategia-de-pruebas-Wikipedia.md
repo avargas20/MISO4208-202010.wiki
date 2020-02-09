@@ -4,6 +4,16 @@
 
 # Contexto de ejecución del proceso de pruebas
 ## Presupuesto de pruebas
+* Recurso humano: 2 ingenieros.
+* Tiempo:
+
+| Actividad                                                                                         | Tiempo invertido (horas) |
+|---------------------------------------------------------------------------------------------------|--------------------------|
+| Adecuación de ambiente de desarrollo (Android Studio) | 3,5                        |
+| Análisis del código de la aplicación                                                              | 2                        |
+| Probar todas las distintas características de la aplicación                                       | 1                        |
+| Seleccionar características "core" que serán probadas                                             | 0.5                      |
+| Documentación en la wiki de las características "core" que serán probadas                         | 3                        |
 
 
 ## Infraestructura disponible
