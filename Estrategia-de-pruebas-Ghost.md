@@ -21,7 +21,14 @@ Ghost es una solución de gestión de contenidos basado en NodeJS, con multitud 
 
 
 ## Infraestructura disponible
-* **Hardware:** 4 equipos portátiles.
+Para las pruebas de esta aplicación se cuenta con un PC de las siguientes características:
+* Operating System: Windows 10 Pro 64-bit
+* Language: Español (Regional Setting: Español(Estados unidos))
+* System Manufacturer: Dell
+* System Model: Latitude 7490
+* Processor: Intel(R) Core(TM) i7-8650U CPU @ 1.90GHz, ~2.11GHz
+* Memory: 16 GB RAM
+* Available OS Memory: 15.9 GB RAM
 
 ## Posibles herramientas a usar
 * Cypress
