@@ -1,3 +1,29 @@
+
+## Contexto de ejecución de las pruebas
+### Tiempos invertidos
+Los tiempos invertidos y el detalle de cada actividad fueron los siguientes:
+
+| Actividad                                                                                         | Tiempo invertido (horas) |
+|---------------------------------------------------------------------------------------------------|--------------------------|
+| Adecuación de ambiente de desarrollo (Android Studio y maquina virtual de un dispositivo Android) | 3                        |
+| Clonar y montar código de la aplicación                                                           | 0.5                      |
+| Análisis del código de la aplicación                                                              | 2                        |
+| Probar todas las distintas características de la aplicación                                       | 1                        |
+| Seleccionar características "core" que serán probadas                                             | 0.5                      |
+| Documentación en la wiki de las características "core" que serán probadas                         | 3                        |
+
+### Recursos del equipo
+* Computador Windows 10 Home Edition
+* Emulador de celular Pixel 2 API 29
+
+### Tiempos asignados al proyecto
+* 4 horas dedicadas de uno de los integrantes del equipo
+
+### Objetivos
+Los objetivos del proceso de pruebas tienen como fin probar las principales características funcionales mencionadas en este plan para encontrar la mayor cantidad de defectos posibles
+
+
+
 ## Pruebas realizadas
 Para la aplicación móvil Car Report se realizaron pruebas manuales para entender la aplicación, a partir de estas pudimos identificar los siguientes grupos de "features" a probar, así como los pasos para realizarlos:
 
@@ -31,27 +57,3 @@ Pantallas asociadas a esta funcionalidad
 Pantallas asociadas a esta funcionalidad
 
 ![](https://github.com/avargas20/MISO4208-202010/blob/master/static/carreport-verreportes.png)
-
-## Contexto de ejecución de las pruebas
-### Tiempos invertidos
-Los tiempos invertidos y el detalle de cada actividad fueron los siguientes:
-
-| Actividad                                                                                         | Tiempo invertido (horas) |
-|---------------------------------------------------------------------------------------------------|--------------------------|
-| Adecuación de ambiente de desarrollo (Android Studio y maquina virtual de un dispositivo Android) | 3                        |
-| Clonar y montar código de la aplicación                                                           | 0.5                      |
-| Análisis del código de la aplicación                                                              | 2                        |
-| Probar todas las distintas características de la aplicación                                       | 1                        |
-| Seleccionar características "core" que serán probadas                                             | 0.5                      |
-| Documentación en la wiki de las características "core" que serán probadas                         | 3                        |
-
-### Recursos del equipo
-* Computador Windows 10 Home Edition
-* Emulador de celular Pixel 2 API 29
-
-### Tiempos asignados al proyecto
-* 4 horas dedicadas de uno de los integrantes del equipo
-
-### Objetivos
-Los objetivos del proceso de pruebas tienen como fin probar las principales características funcionales mencionadas en este plan para encontrar la mayor cantidad de defectos posibles
-
