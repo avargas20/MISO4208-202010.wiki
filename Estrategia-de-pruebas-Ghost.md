@@ -11,11 +11,12 @@ Ghost es una solución de gestión de contenidos basado en NodeJS, con multitud 
 * **Tiempo:** Los tiempos invertidos y el detalle de cada actividad fueron los siguientes:
 | Actividad                                                                                         | Tiempo invertido (horas) |
 |---------------------------------------------------------------------------------------------------|--------------------------|
-| Configurar ambiente de desarrollo (Android Studio) y estabilizar aplicación | 2                        |
-| Analizar el código de la aplicación                                                              | 3                        |
-| Probar funcionalidad y características de la aplicación                                       | 1                        |
-| Seleccionar características core                                             | 1                      |
-| Documentar los resultados                         | 3                        |
+| Adecuación de ambiente de desarrollo (NodeJs) | 1                        |
+| Clonar y montar código de la aplicación                                                           | 0.5                      |
+| Análisis del código de la aplicación                                                              | 3                        |
+| Probar todas las distintas características de la aplicación                                       | 1                        |
+| Seleccionar características "core" que serán probadas                                             | 1                      |
+| Documentación en la wiki de las características "core" que serán probadas                         | 3                        |
 
 
 ## Infraestructura disponible
