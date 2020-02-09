@@ -1,3 +1,4 @@
+## Pruebas realizadas
 Para la aplicación móvil Car Report se realizaron pruebas manuales para entender la aplicación, a partir de estas pudimos identificar los siguientes grupos de "features" a probar, así como los pasos para realizarlos:
 
 1. Agregar un nuevo vehiculo, acciones a probar:
@@ -31,6 +32,7 @@ Pantallas asociadas a esta funcionalidad
 
 ![](https://github.com/avargas20/MISO4208-202010/blob/master/static/carreport-verreportes.png)
 
+## Tiempos invertidos
 Los tiempos invertidos y el detalle de cada actividad fueron los siguientes:
 
 | Actividad                                                                                         | Tiempo invertido (horas) |
@@ -41,3 +43,5 @@ Los tiempos invertidos y el detalle de cada actividad fueron los siguientes:
 | Probar todas las distintas características de la aplicación                                       | 1                        |
 | Seleccionar características "core" que serán probadas                                             | 0.5                      |
 | Documentación en la wiki de las características "core" que serán probadas                         | 3                        |
+
+
