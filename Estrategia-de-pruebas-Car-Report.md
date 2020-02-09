@@ -1,4 +1,4 @@
-Para la aplicación móvil Car Report se identifican los siguientes grupos de características que deben serán probados:
+Para la aplicación móvil Car Report se realizaron pruebas manuales para entender la aplicación, a partir de estas pudimos identificar los siguientes grupos de "features" a probar, así como los pasos para realizarlos:
 
 1. Agregar un nuevo vehiculo, acciones a probar:
 * 1. Indicar nombre
