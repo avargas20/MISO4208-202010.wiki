@@ -12,7 +12,7 @@
 
 ### Setup de aplicaciones y ambiente
 * [Car report (Móvil)](https://github.com/avargas20/MISO4208-202010/wiki/Setup-Car-report)
-* [Wikipedia (Móvil)]()
+* [Wikipedia (Móvil)](https://github.com/avargas20/MISO4208-202010/wiki/Setup-Wikipedia)
 * [Ghost (Web)](https://github.com/avargas20/MISO4208-202010/wiki/Setup-Ghost)
 
 ### Pruebas exploratorias
