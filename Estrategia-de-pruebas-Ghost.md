@@ -7,8 +7,16 @@ Ghost es una solución de gestión de contenidos basado en NodeJS, con multitud 
 
 # Contexto de ejecución del proceso de pruebas
 ## Presupuesto de pruebas
-* **Recurso Humano:** 4 ingenieros.
-* **Tiempo:** 10 horas total equipo pruebas por semana
+* **Recurso Humano:** 1 ingeniero de prueba.
+* **Tiempo:** Los tiempos invertidos y el detalle de cada actividad fueron los siguientes:
+| Actividad                                                                                         | Tiempo invertido (horas) |
+|---------------------------------------------------------------------------------------------------|--------------------------|
+| Configurar ambiente de desarrollo (Android Studio) y estabilizar aplicación | 2                        |
+| Analizar el código de la aplicación                                                              | 3                        |
+| Probar funcionalidad y características de la aplicación                                       | 1                        |
+| Seleccionar características core                                             | 1                      |
+| Documentar los resultados                         | 3                        |
+
 
 ## Infraestructura disponible
 * **Hardware:** 4 equipos portátiles.
