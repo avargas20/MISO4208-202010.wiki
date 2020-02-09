@@ -36,7 +36,7 @@ Aún sin determinar, ya que el software es de tipo móvil.
 
 # Objetivos del proceso de pruebas.
 
-* Entender el funcionamiento de la aplicación a nivel funcional y de programación.
+* Entender el comportamiento de la aplicación a nivel funcional y de programación.
 * Probar las principales características funcionales e identificar los posibles fallos.
 
 # Funcionalidades a probar
