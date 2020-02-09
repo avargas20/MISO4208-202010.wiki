@@ -4,22 +4,37 @@
 
 # Contexto de ejecución del proceso de pruebas
 ## Presupuesto de pruebas
-* **Recurso Humano:** 4 ingenieros.
-* **Tiempo:** 10 horas total equipo pruebas por semana
+
 
 ## Infraestructura disponible
-* **Hardware:** 4 equipos portátiles.
+
 
 ## Posibles herramientas a usar
 * Cypress
 * Protractor
 
 # Objetivos del proceso de pruebas.
-Para iniciar se realizarán pruebas exploratorias del código fuente, así como también correr pruebas unitarias de la aplicación. 
-Se realizarán también pruebas funcionales con el fin de probar las diferentes características que nos brinda Ghost. 
+
 
 # Funcionalidades a probar
-En la aplicación se identifican los siguientes grupos de características que deben serán probados:
+Se han identificado los siguientes grupos de características para ser probados en la aplicación:
+
+Autenticación
+* Ingresar con una cuenta válida
+* Ingresar con una cuenta inválida
+* Salir
+
+Búsqueda
+* Buscar algo que exista.
+* Buscar algo que no exista.
+
+Contribución
+* Guardar una página.
+* Eliminar una página.
+* Agragar la mísma página 2 veces.
 
 # Tipos y niveles de pruebas a realizar
-de acuerdo con los elementos anteriores descritos en la estrategia
+
+* Pruebas exploratorias manuales: se realizarán por cada uno de los integrantes del equipo con un navegador de internet diferente y sobre diferentes dispositivos móviles cada uno con sistema operativo Android.
+
+* Pruebas end-to-end automáticas: luego de configurar el ambiente de desarrollo para cada una de las aplicaciones todos los integrantes del equipo
