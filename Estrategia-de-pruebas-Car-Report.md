@@ -31,3 +31,12 @@ Pantallas asociadas a esta funcionalidad
 
 ![](https://github.com/avargas20/MISO4208-202010/blob/master/static/carreport-verreportes.png)
 
+Los tiempos invertidos y el detalle de cada actividad fueron los siguientes:
+| Actividad                                                                                         | Tiempo invertido (horas) |
+|---------------------------------------------------------------------------------------------------|--------------------------|
+| Adecuación de ambiente de desarrollo (Android Studio y máquina virtual de un dispositivo Android) | 3                        |
+| Clonar y montar código de la aplicación                                                           | 1                      |
+| Probar todas las distintas características de la aplicación                                       | 2                       |
+| Seleccionar características "core" que seran probadas                                             | 0.5                      |
+| Documentación en la wiki de las características "core" que serán probadas                         | 3                        |
+
