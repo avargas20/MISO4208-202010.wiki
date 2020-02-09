@@ -27,7 +27,7 @@
 ### Estrategia de pruebas
 * [Car report (Móvil)](https://github.com/avargas20/MISO4208-202010/wiki/Estrategia-de-pruebas-Car-Report)
 * [Wikipedia (Móvil)]()
-* [Ghost (Web)]()
+* [Ghost (Web)](https://github.com/avargas20/MISO4208-202010/wiki/Estrategia-de-pruebas-Ghost)
 
 ### Arquitectura de la solución
 * [Modelo de componentes]()
