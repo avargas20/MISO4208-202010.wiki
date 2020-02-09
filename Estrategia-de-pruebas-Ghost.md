@@ -1,6 +1,8 @@
 # Descripción de la app bajo pruebas
 Ghost es una solución de gestión de contenidos basado en NodeJS, con multitud de integraciones que permite una completa personalización del aspecto. Es una solución que resulta muy amigable para cualquier desarrollador.
+
 **Página web:** https://ghost.org/
+
 **Repositorio Github:** https://github.com/TryGhost/Ghost
 
 # Contexto de ejecución del proceso de pruebas
