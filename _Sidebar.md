@@ -30,11 +30,6 @@
 * [Ghost (Web)](https://github.com/avargas20/MISO4208-202010/wiki/Estrategia-de-pruebas-Ghost)
 
 ### Arquitectura de la solución
+* [Modelo de contexto]()
 * [Modelo de componentes]()
-* [Modelo de despliegue]()
-* [Modelo de datos]()
 
-### Tegnologías a usar
-
-
-***
