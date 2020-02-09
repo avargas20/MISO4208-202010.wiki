@@ -25,7 +25,7 @@
 ## Micro Sprint 2
 
 ### Estrategia de pruebas
-* [Car report (Móvil)]()
+* [Car report (Móvil)](https://github.com/avargas20/MISO4208-202010/wiki/Estrategia-de-pruebas-Car-Report)
 * [Runner Up (Móvil)]()
 * [Ghost (Web)]()
 
