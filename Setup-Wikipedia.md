@@ -10,3 +10,5 @@ Para correr la aplicación se requiere clonar el repositorio y ejecutar el coman
 gradle assembleFullRelease
 
 Una vez descargado el código fuente se despliega la aplicación usando Android Studio:
+
+![](https://github.com/avargas20/MISO4208-202010/blob/master/static/wikipedia.png)
