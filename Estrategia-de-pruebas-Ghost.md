@@ -28,7 +28,7 @@ Para las pruebas de esta aplicación se cuenta con un PC de las siguientes carac
 * System Model: Latitude 7490
 * Processor: Intel(R) Core(TM) i7-8650U CPU @ 1.90GHz, ~2.11GHz
 * Memory: 16 GB RAM
-* Available OS Memory: 15.9 GB RAM
+* Available OS Memory: 294 GB RAM
 
 ## Posibles herramientas a usar
 * Cypress
@@ -39,20 +39,48 @@ Para iniciar se realizarán pruebas exploratorias del código fuente, así como 
 Se realizarán también pruebas funcionales con el fin de probar las diferentes características que nos brinda Ghost. 
 
 # Funcionalidades a probar
-Para la aplicación web Ghost se identifican los siguientes grupos de características que deben serán probados:
+Para la aplicación web Ghost se identifican los siguientes grupos de características que deben ser probados:
+### 1. Cuenta Usuario:
 * Creación de cuenta
 * Login
 * Logout
+
+Pantallas asociadas a esta funcionalidad:
+
+![Creación cuenta](https://github.com/avargas20/MISO4208-202010/blob/master/static/registro_ghost.jpg)
+![Login](https://github.com/avargas20/MISO4208-202010/blob/master/static/ghost_login.jpg)
+![Logout](https://github.com/avargas20/MISO4208-202010/blob/master/static/ghost_logout.jpg)
+
+### 2. Post:
 * Crear Post
 * Publicar Post
 * Actualizar Post
 * Deshacer Post
+
+Pantallas asociadas a esta funcionalidad:
+
+![Crear Post](https://github.com/avargas20/MISO4208-202010/blob/master/static/ghost_crear_post.jpg)
+![Publicar post](https://github.com/avargas20/MISO4208-202010/blob/master/static/ghost_publicar_post.jpg)
+![Actualizar post](https://github.com/avargas20/MISO4208-202010/blob/master/static/ghost_actualizar_post.jpg)
+![Deshacer Post](https://github.com/avargas20/MISO4208-202010/blob/master/static/ghost_deshacer_post.jpg)
+
+### 3. Página:
 * Crear Página
 * Publicar Página
 * Actualizar Página
 * Deshacer Página
+
+Pantallas asociadas a esta funcionalidad:
+![Crear Página](https://github.com/avargas20/MISO4208-202010/blob/master/static/ghost_crear_pagina.jpg)
+![Publicar Página](https://github.com/avargas20/MISO4208-202010/blob/master/static/ghost_publicar_pagina.jpg)
+![Actualizar Página](https://github.com/avargas20/MISO4208-202010/blob/master/static/ghost_actualizar_pagina.jpg)
+![Deshacer Página](https://github.com/avargas20/MISO4208-202010/blob/master/static/ghost_deshacer_pagina.jpg)
+
+### 4. Tag:
 * Crear Tag
 * Borrar Tag
+
+### 5. Filtros:
 * Filtrar Post por Tag
 * Filtar Post por Autor
 
