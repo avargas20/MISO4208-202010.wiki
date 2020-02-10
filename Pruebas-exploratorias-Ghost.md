@@ -1,15 +1,15 @@
 Navegación dentro de la aplicación:
 
-![](https://github.com/avargas20/MISO4208-202010/blob/master/static/registro_ghost.jpg)
+![](https://github.com/avargas20/MISO4208-202010/blob/master/static/ghost_registro.jpg)
 
-![](https://github.com/avargas20/MISO4208-202010/blob/master/static/invitar_ghost.jpg)
+![](https://github.com/avargas20/MISO4208-202010/blob/master/static/ghost_invitar.jpg)
 
-![](https://github.com/avargas20/MISO4208-202010/blob/master/static/principal_ghost.jpg)
+![](https://github.com/avargas20/MISO4208-202010/blob/master/static/ghost_principal.jpg)
 
-![](https://github.com/avargas20/MISO4208-202010/blob/master/static/post_ghost.jpg)
+![](https://github.com/avargas20/MISO4208-202010/blob/master/static/ghost_post.jpg)
 
-![](https://github.com/avargas20/MISO4208-202010/blob/master/static/pages_ghost.jpg)
+![](https://github.com/avargas20/MISO4208-202010/blob/master/static/ghost_paginas.jpg)
 
-![](https://github.com/avargas20/MISO4208-202010/blob/master/static/tags_ghost.jpg)
+![](https://github.com/avargas20/MISO4208-202010/blob/master/static/ghost_tags.jpg)
 
-![](https://github.com/avargas20/MISO4208-202010/blob/master/static/staff_ghost.jpg)
+![](https://github.com/avargas20/MISO4208-202010/blob/master/static/ghost_staff.jpg)
