@@ -87,7 +87,7 @@ Pantallas asociadas a esta funcionalidad:
 
 ### 5. Filtros:
 * Filtrar Post por Tag
-* Filtar Post por Autor
+* Filtrar Post por Autor
 
 Pantallas asociadas a esta funcionalidad:
 
