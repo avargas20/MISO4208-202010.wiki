@@ -49,6 +49,9 @@ Se han identificado los siguientes grupos de características para ser probados 
 
 Pantallas asociadas a esa funcionalidad:
 
+![](https://github.com/avargas20/MISO4208-202010/blob/master/static/wikipedia-1-login.png)
+![](https://github.com/avargas20/MISO4208-202010/blob/master/static/wikipedia-2-registro.png)
+![](https://github.com/avargas20/MISO4208-202010/blob/master/static/wikipedia-3-logout.png)
 
 ***
 
@@ -58,10 +61,13 @@ Pantallas asociadas a esa funcionalidad:
 
 Pantallas asociadas a esa funcionalidad:
 
+![](https://github.com/avargas20/MISO4208-202010/blob/master/static/wikipedia-4-buscar.png)
 
 ***
 
-## 3. Contribución
-* Guardar una página.
-* Eliminar una página.
-* Agragar la mísma página 2 veces.
+## 3. Historial
+* Una página se agrega al historial.
+* Remover una página del historial.
+
+![](https://github.com/avargas20/MISO4208-202010/blob/master/static/wikipedia-5-historia.png)
+![](https://github.com/avargas20/MISO4208-202010/blob/master/static/wikipedia-6-eliminar-historia.png)
