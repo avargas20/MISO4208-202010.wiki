@@ -49,7 +49,7 @@ Se han identificado los siguientes grupos de características para ser probados 
 
 Pantallas asociadas a esa funcionalidad:
 
-![](https://github.com/avargas20/MISO4208-202010/blob/master/static/wikipedia-1-login.png)
+<img src="https://github.com/avargas20/MISO4208-202010/blob/master/static/wikipedia-1-login.png" width="48">
 ![](https://github.com/avargas20/MISO4208-202010/blob/master/static/wikipedia-2-registro.png)
 ![](https://github.com/avargas20/MISO4208-202010/blob/master/static/wikipedia-3-logout.png)
 
