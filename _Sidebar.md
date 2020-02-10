@@ -30,6 +30,6 @@
 * [Ghost (Web)](https://github.com/avargas20/MISO4208-202010/wiki/Estrategia-de-pruebas-Ghost)
 
 ### Arquitectura de la solución propuesta
-* [Modelos de arquitectura]()
+* [Modelos de arquitectura](https://github.com/avargas20/MISO4208-202010/wiki/Modelos-de-arquitectura)
 
 ***
