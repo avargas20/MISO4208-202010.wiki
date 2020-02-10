@@ -16,4 +16,4 @@ La aplicación está alojada en un repositorio público en la siguiente direcci�
 
 Se descarga el código fuente de gitHub y se visualiza en Visual Studio Code
 
-![](https://github.com/avargas20/MISO4208-202010/blob/master/static/code_ghost.jpg)
+![](https://github.com/avargas20/MISO4208-202010/blob/master/static/ghost_codigo.jpg)
