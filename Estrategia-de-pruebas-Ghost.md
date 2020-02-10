@@ -47,7 +47,7 @@ Para la aplicación web Ghost se identifican los siguientes grupos de caracterí
 
 Pantallas asociadas a esta funcionalidad:
 
-![Creación cuenta](https://github.com/avargas20/MISO4208-202010/blob/master/static/registro_ghost.jpg)
+![Creación cuenta](https://github.com/avargas20/MISO4208-202010/blob/master/static/ghost_registro.jpg)
 ![Login](https://github.com/avargas20/MISO4208-202010/blob/master/static/ghost_login.jpg)
 ![Logout](https://github.com/avargas20/MISO4208-202010/blob/master/static/ghost_logout.jpg)
 
@@ -80,9 +80,17 @@ Pantallas asociadas a esta funcionalidad:
 * Crear Tag
 * Borrar Tag
 
+Pantallas asociadas a esta funcionalidad:
+
+![Crear Tags](https://github.com/avargas20/MISO4208-202010/blob/master/static/ghost_crear_tags.jpg)
+![Borrar Tags](https://github.com/avargas20/MISO4208-202010/blob/master/static/ghost_delete_tags.jpg)
+
 ### 5. Filtros:
 * Filtrar Post por Tag
 * Filtar Post por Autor
 
+Pantallas asociadas a esta funcionalidad:
 
+![Filtrar Autor](https://github.com/avargas20/MISO4208-202010/blob/master/static/ghost_filtrar_autor.jpg)
+![Filtrar Tags](https://github.com/avargas20/MISO4208-202010/blob/master/static/ghost_filtrar_tags.jpg)
 
