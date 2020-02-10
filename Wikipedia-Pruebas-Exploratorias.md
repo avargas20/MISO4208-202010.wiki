@@ -20,17 +20,14 @@ Esta funcionalidad permite buscar artículos dentro de la aplicación y seleccio
 
 ![](https://github.com/avargas20/MISO4208-202010/blob/master/static/wikipedia-realziar_busqueda.png)
 
+### Mostrar artículo
+
+Esta funcionalidad permite visualizar el contenido de los artículos consultados (Funciona según lo esperado).
+
+![](https://github.com/avargas20/MISO4208-202010/blob/master/static/wikipedia-ver_articulo.png)
+
 ### Ver historial
 
 Esta funcionalidad permite visualizar en forma de lista el historial de artículos consultados (Funciona según lo esperado).
 
 ![](https://github.com/avargas20/MISO4208-202010/blob/master/static/wikipedia-mi_historial.png)
-
-### Mostrar artículo
-
-Esta funcionalidad permite visualizar el contenido de los artículos consultados (Funciona según lo esperado).
-![](https://github.com/avargas20/MISO4208-202010/blob/master/static/wikipedia-ver_articulo.png)
-
-### Items en el historial
-
-![](https://github.com/avargas20/MISO4208-202010/blob/master/static/wikipedia-historial_items.png)
