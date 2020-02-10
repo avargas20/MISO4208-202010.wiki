@@ -91,6 +91,7 @@ Pantallas asociadas a esta funcionalidad:
 
 Pantallas asociadas a esta funcionalidad:
 
-![Filtrar Autor](https://github.com/avargas20/MISO4208-202010/blob/master/static/ghost_filtrar_autor.jpg)
 ![Filtrar Tags](https://github.com/avargas20/MISO4208-202010/blob/master/static/ghost_filtrar_tags.jpg)
+![Filtrar Autor](https://github.com/avargas20/MISO4208-202010/blob/master/static/ghost_filtrar_autor.jpg)
+
 
