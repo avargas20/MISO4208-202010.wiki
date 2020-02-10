@@ -8,27 +8,27 @@ Se identificó que si la autenticación es válida la aplicación redirecciona a
 
 ### Ver listas
 
-Esta funcionalidad permite visualizar en forma de lista los artículos guardados y el total de los mismos.
+Esta funcionalidad permite visualizar en forma de lista los artículos guardados y el total de los mismos (Funciona según lo esperado).
 
 ![](https://github.com/avargas20/MISO4208-202010/blob/master/static/wikipedia-mis_listas.png)
 
 ### Página de búsquedas
 
-Esta funcionalidad permite buscar artículos dentro de la aplicación y seleccionar el idioma de su preferencia.
+Esta funcionalidad permite buscar artículos dentro de la aplicación y seleccionar el idioma de su preferencia (Funciona según lo esperado).
 
 ![](https://github.com/avargas20/MISO4208-202010/blob/master/static/wikipedia-busqueda.png)
 
+![](https://github.com/avargas20/MISO4208-202010/blob/master/static/wikipedia-realziar_busqueda.png)
+
 ### Ver historial
 
+Esta funcionalidad permite visualizar en forma de lista el historial de artículos consultados (Funciona según lo esperado).
 
 ![](https://github.com/avargas20/MISO4208-202010/blob/master/static/wikipedia-mi_historial.png)
 
-### Realizar búsqueda
-
-![](https://github.com/avargas20/MISO4208-202010/blob/master/static/wikipedia-realziar_busqueda.png)
-
 ### Mostrar artículo
 
+Esta funcionalidad permite visualizar el contenido de los artículos consultados (Funciona según lo esperado).
 ![](https://github.com/avargas20/MISO4208-202010/blob/master/static/wikipedia-ver_articulo.png)
 
 ### Items en el historial
