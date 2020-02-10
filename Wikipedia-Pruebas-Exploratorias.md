@@ -4,7 +4,7 @@ Se realizaron pruebas exploratorias a las siguientes funcionalidades de la aplic
 
 Se identificó que si la autenticación es válida la aplicación redirecciona a la búsqueda de artículos y permite visualizar los artículos relacionados con los temas de actualidad (Funciona según lo esperado).
 
-![](https://github.com/avargas20/MISO4208-202010/blob/master/static/wikipedia-pagina_principal.png)
+<img src="https://github.com/avargas20/MISO4208-202010/blob/master/static/wikipedia-pagina_principal.png" width="300">
 
 ***
 
@@ -12,7 +12,7 @@ Se identificó que si la autenticación es válida la aplicación redirecciona a
 
 Esta funcionalidad permite visualizar en forma de lista los artículos guardados y el total de los mismos (Funciona según lo esperado).
 
-![](https://github.com/avargas20/MISO4208-202010/blob/master/static/wikipedia-mis_listas.png)
+<img src="https://github.com/avargas20/MISO4208-202010/blob/master/static/wikipedia-mis_listas.png" width="300">
 
 ***
 
@@ -20,9 +20,9 @@ Esta funcionalidad permite visualizar en forma de lista los artículos guardados
 
 Esta funcionalidad permite buscar artículos dentro de la aplicación y seleccionar el idioma de su preferencia (Funciona según lo esperado).
 
-![](https://github.com/avargas20/MISO4208-202010/blob/master/static/wikipedia-busqueda.png)
+<img src="https://github.com/avargas20/MISO4208-202010/blob/master/static/wikipedia-busqueda.png" width="300">
 
-![](https://github.com/avargas20/MISO4208-202010/blob/master/static/wikipedia-realziar_busqueda.png)
+<img src="https://github.com/avargas20/MISO4208-202010/blob/master/static/wikipedia-realziar_busqueda.png" width="300">
 
 ***
 
@@ -30,7 +30,7 @@ Esta funcionalidad permite buscar artículos dentro de la aplicación y seleccio
 
 Esta funcionalidad permite visualizar el contenido de los artículos consultados (Funciona según lo esperado).
 
-![](https://github.com/avargas20/MISO4208-202010/blob/master/static/wikipedia-ver_articulo.png)
+<img src="https://github.com/avargas20/MISO4208-202010/blob/master/static/wikipedia-ver_articulo.png" width="300">
 
 ***
 
@@ -38,4 +38,4 @@ Esta funcionalidad permite visualizar el contenido de los artículos consultados
 
 Esta funcionalidad permite visualizar en forma de lista el historial de artículos consultados (Funciona según lo esperado).
 
-![](https://github.com/avargas20/MISO4208-202010/blob/master/static/wikipedia-mi_historial.png)
+<img src="https://github.com/avargas20/MISO4208-202010/blob/master/static/wikipedia-mi_historial.png" width="300">
