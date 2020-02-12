@@ -8,13 +8,14 @@ La aplicación será una solución web que recibirá solicitudes de pruebas de p
 ## Diagrama de componentes
 A continuación se describe el diagrama de componentes planeado de nuestra aplicación:
 
-![Diagrama de componentes](https://github.com/avargas20/MISO4208-202010/blob/master/static/diagrama_componentes.png)
+![Diagrama de componentes](https://github.com/avargas20/MISO4208-202010/blob/master/static/diagrama_componentes_v2.png)
 
 La aplicación estará desplegada en una instancia EC2 de tipo gratuito, esta instancia recibirá las solicitudes de pruebas de los clientes y las enviará a una cola SQS de Amazon. 
 De forma asíncrona otra instancia EC2 de tipo gratuito, procesará la solicitud y generará los resultados guardandolos en un FileServer que compartirá con la instancia Web, así como también de una BD RDS de Amazon.
 La capa web también se encarga de mostrar los resultados de las pruebas a los usuarios, para hacerlo consulta el FileServer y la BD y muestra por pantalla a los usuarios los resultados.
 
 ## Modelo de datos
+A continuación se describe el modelo de datos planeado de nuestra aplicación:
 
 ![](https://github.com/avargas20/MISO4208-202010/blob/master/static/modelo_datos.png)
 
