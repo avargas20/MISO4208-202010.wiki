@@ -13,3 +13,10 @@ A continuación se describe el diagrama de componentes planeado de nuestra aplic
 La aplicación estará desplegada en una instancia EC2 de tipo gratuito, esta instancia recibirá las solicitudes de pruebas de los clientes y las enviará a una cola SQS de Amazon. 
 De forma asíncrona otra instancia EC2 de tipo gratuito, procesará la solicitud y generará los resultados guardandolos en un FileServer que compartirá con la instancia Web, así como también de una BD RDS de Amazon.
 La capa web también se encarga de mostrar los resultados de las pruebas a los usuarios, para hacerlo consulta el FileServer y la BD y muestra por pantalla a los usuarios los resultados.
+
+## Modelo de datos
+
+![](https://github.com/avargas20/MISO4208-202010/blob/master/static/modelo_datos.png)
+
+La tabla "Prueba" es la que almacena todas las pruebas que un usuario manda a ejecutar en una solicitud particular.
+Cada una de estas pruebas de una solicitud se asocia a un plan, que es el que contiene el script de la prueba a ejecutar, así como la relación con las otras tablas, en el caso de la herramienta (Cypress, Pupperteer, Protractor, etc.) y en el módulo que le pertenece a una versión de una aplicación. Los módulos son por ejemplo (en la aplicación Ghost): el login, agregar un tag, eliminar un tag etc.
