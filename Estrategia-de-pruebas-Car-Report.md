@@ -46,20 +46,20 @@ Los objetivos del proceso de pruebas tienen como fin probar las principales cara
 Para la aplicación móvil Car Report se realizaron pruebas manuales para entender la aplicación, a partir de estas pudimos identificar los siguientes grupos de "features" a probar, así como los pasos para realizarlos:
 
 ### 1. Agregar un nuevo vehiculo, acciones a probar:
-* 1. Indicar nombre
-* 2. Indicar color para identificarlo dentro de la app
-* 3. Indicar kilometraje inicial
-* 4. Indicar si se encuentra activo o inactivo
+* Indicar nombre
+* Indicar color para identificarlo dentro de la app
+* Indicar kilometraje inicial
+* Indicar si se encuentra activo o inactivo
 
 Pantallas asociadas a esta funcionalidad:
 
 ![](https://github.com/avargas20/MISO4208-202010/blob/master/static/carreport-agregarvehiculo.png)
 
 
-### 2. Agregar un nuevo evento del vehiculo, acciones a probar:
-* 1. Agregar un ingreso
-* 2. Agregar un gasto
-* 3. Agregar reporte de combustible
+### 2. Agregar un nuevo evento del vehículo, acciones a probar:
+* Agregar un ingreso
+* Agregar un gasto
+* Agregar reporte de combustible
 
 Pantallas asociadas a esta funcionalidad
 
@@ -67,10 +67,10 @@ Pantallas asociadas a esta funcionalidad
 
 
 ### 3. Visualización de reportes, acciones a probar:
-* 1. Visualizar reporte de consumo de combustible
-* 2. Visualizar reporte de precio invertido en combustible
-* 3. Visualizar reporte de distancia recorrida
-* 4. Visualizar reporte de costos generales del vehiculo
+* Visualizar reporte de consumo de combustible
+* Visualizar reporte de precio invertido en combustible
+* Visualizar reporte de distancia recorrida
+* Visualizar reporte de costos generales del vehiculo
 
 Pantallas asociadas a esta funcionalidad
 
