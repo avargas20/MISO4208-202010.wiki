@@ -37,6 +37,6 @@
 ## Micro Sprint 3
 
 ### Descripción de aplicaciones seleccionadas
-* [Car report (Móvil)](https://github.com/avargas20/MISO4208-202010/wiki/Diccionario-de-datos-Car-Report)
+* [Car report (Móvil)](https://github.com/avargas20/MISO4208-202010/wiki/Caracter%C3%ADsticas-Car-Report)
 * [Wikipedia (Móvil)]()
 * [Ghost (Web)]()
