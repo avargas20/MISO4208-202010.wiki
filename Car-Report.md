@@ -14,5 +14,13 @@ La aplicación se encuentra disponible en [Google Play Store](https://play.googl
 Imágenes de la aplicación 
 
 ![](https://github.com/avargas20/MISO4208-202010/blob/master/static/carreport-aplicaciones_escogidas.png)
+
+***
+
+### Características técnicas
+
+* **Versión:** 3.25.0 (FOSS)
+* **Licencia:** Apache 2.0
+* **Requiere android:** 4.0.3 y versiones posteriores
  
 
