@@ -5,7 +5,7 @@ Se realizan pruebas básicas de navegabilidad dentro de la aplicación, evidenci
 
 ### Funcionalidades destacadas
 
-* Añadir uno o más carros
+* Añadir carro
 * Ingresar datos sobre tanqueo de gasolina
 * Ingresar otros tipos de gastos
 * Hacer cálculos sobre los diferentes gastos
