@@ -38,9 +38,6 @@ Las herramientas para probar las apps móviles aún se encuentran en determinaci
 # Objetivos del proceso de pruebas
 Los objetivos del proceso de pruebas tienen como fin probar las principales características funcionales mencionadas en este plan para encontrar la mayor cantidad de defectos posibles
 
-### Tiempos asignados al proyecto
-* 4 horas dedicadas de uno de los integrantes del equipo
-
 
 
 
