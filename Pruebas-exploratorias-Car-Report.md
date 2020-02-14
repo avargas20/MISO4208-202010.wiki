@@ -3,7 +3,7 @@ Se realizan pruebas básicas de navegabilidad dentro de la aplicación, evidenci
 ## Navegación dentro de la app:
 ![Navegación car report](https://github.com/avargas20/MISO4208-202010/blob/master/static/navegacion_car_report.png)
 
-**Funcionalidades destacadas:**
+### Funcionalidades destacadas
 
 * Añadir uno o más carros
 * Ingresar datos sobre tanqueo de gasolina
