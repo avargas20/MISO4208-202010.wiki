@@ -1,2 +1,2 @@
 * [Diccionario de datos](https://github.com/avargas20/MISO4208-202010/wiki/Diccionario-de-datos-Car-Report)
-* [https://github.com/avargas20/MISO4208-202010/wiki/Caracter%C3%ADsticas-t%C3%A9cnicas-Car-Report](Características técnicas)
+* [Características técnicas](https://github.com/avargas20/MISO4208-202010/wiki/Caracter%C3%ADsticas-t%C3%A9cnicas-Car-Report)
