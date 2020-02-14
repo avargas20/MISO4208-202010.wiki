@@ -18,8 +18,10 @@ Los tiempos invertidos y el detalle de cada actividad fueron los siguientes:
 
 ## Infraestructura disponible
 Para las pruebas de esta aplicación se cuenta con un PC de las siguientes características:
-| Operating System    | Windows 10 Home 64-bit (10.0, Build 18363) (18362.19h1_release.190318-1202) |
+
+| Característica      | Descripción                                                                 |
 |---------------------|-----------------------------------------------------------------------------|
+| Operating System    | Windows 10 Home 64-bit (10.0, Build 18363) (18362.19h1_release.190318-1202) |
 | System Model        | Predator PH315-51                                                           |
 | BIOS                | V1.19 (type: UEFI)                                                          |
 | Processor           | Intel(R) Core(TM) i7-8750H CPU @ 2.20GHz (12 CPUs), ~2.2GHz                 |
