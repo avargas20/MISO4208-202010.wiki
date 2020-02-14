@@ -13,6 +13,8 @@ Se realizan pruebas básicas de navegabilidad dentro de la aplicación, evidenci
 **Ayuda:**
 ![](https://github.com/avargas20/MISO4208-202010/blob/master/static/navegacion_car_report_help.png)
 
+Además del análisis anterior, también se ha elaborado un [diccionario de datos](https://github.com/avargas20/MISO4208-202010/wiki/Diccionario-de-datos-Car-Report) teniendo en cuenta los diferentes formularios de la aplicación.
+
 ***
 
 ## Funcionalidades destacadas
