@@ -1,5 +1,3 @@
-El siguiente diccionario de datos ha sido elaborado teniendo en cuenta los diferentes formularios de la aplicación:
-
 | Cars            |        |              |
 |-----------------|--------|--------------|
 | car_name        | string | Not null     |
