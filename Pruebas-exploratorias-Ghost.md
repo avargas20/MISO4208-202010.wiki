@@ -30,4 +30,7 @@ Se realizan pruebas exploratorias básicas de Navegación dentro de la aplicaci�
 Se incluye el siguiente mapa de navegación de toda la aplicación
 
 ![Flujo navegación Ghost](https://github.com/avargas20/MISO4208-202010/blob/master/static/ghost_flujo_navegacion.png)
+
+El flujo de navegación en formato PDF se encuentra en el siguiente enlace:
+[Flujo Navegación Ghost](https://github.com/avargas20/MISO4208-202010/blob/master/static/ghost_Flujo_Navegacion.pdf)
  
