@@ -17,7 +17,8 @@ La capa web también se encarga de mostrar los resultados de las pruebas a los u
 ## Modelo de datos
 A continuación se describe el modelo de datos planeado de nuestra aplicación:
 
-![](https://github.com/avargas20/MISO4208-202010/blob/master/static/modelo_datos.png)
+![](https://github.com/avargas20/MISO4208-202010/blob/master/static/modelo_datosv2.png)
+
 
 La tabla "Prueba" es la que almacena todas las pruebas que un usuario manda a ejecutar en una solicitud particular.
 Cada una de estas pruebas de una solicitud se asocia a un plan, que es el que contiene el script de la prueba a ejecutar, así como la relación con las otras tablas, en el caso de la herramienta (Cypress, Pupperteer, Protractor, etc.) y en el módulo que le pertenece a una versión de una aplicación. Los módulos son por ejemplo (en la aplicación Ghost): el login, agregar un tag, eliminar un tag etc.
