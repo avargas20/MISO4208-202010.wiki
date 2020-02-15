@@ -26,3 +26,4 @@
 
 ### 5. Arquitectura de la solución propuesta
 * [Modelos de arquitectura](https://github.com/avargas20/MISO4208-202010/wiki/Modelos-de-arquitectura)
+* [Mockups](https://github.com/avargas20/MISO4208-202010/wiki/Mockups)
