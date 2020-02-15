@@ -1,4 +1,4 @@
-Se realizan pruebas exploratorias básicas de Navegación dentro de la aplicación:
+Se realizan pruebas exploratorias básicas de navegación dentro de la aplicación:
 
 ### **Registro de usuario:**
 
@@ -11,15 +11,15 @@ Se realizan pruebas exploratorias básicas de Navegación dentro de la aplicaci�
 
 ![](https://github.com/avargas20/MISO4208-202010/blob/master/static/ghost_principal.jpg)
 
-### **Nuevo Post:**
+### **Listado de Post:**
 
 ![](https://github.com/avargas20/MISO4208-202010/blob/master/static/ghost_post.jpg)
 
-### **Página:**
+### **Listado de Páginas:**
 
 ![](https://github.com/avargas20/MISO4208-202010/blob/master/static/ghost_paginas.jpg)
 
-### **Tags:**
+### **Listado de Tags:**
 
 ![](https://github.com/avargas20/MISO4208-202010/blob/master/static/ghost_tags.jpg)
 
