@@ -1,5 +1,9 @@
 Se realizaron pruebas exploratorias a las siguientes funcionalidades de la aplicación:
 
+### Diagrama de navegación
+
+<img src="https://github.com/avargas20/MISO4208-202010/blob/master/static/Navegaci%C3%B3n%20Wikipedia.png">
+
 ### Ingresar a la app
 
 Se identificó que si la autenticación es válida la aplicación redirecciona a la búsqueda de artículos y permite visualizar los artículos relacionados con los temas de actualidad (Funciona según lo esperado).
@@ -39,3 +43,24 @@ Esta funcionalidad permite visualizar el contenido de los artículos consultados
 Esta funcionalidad permite visualizar en forma de lista el historial de artículos consultados (Funciona según lo esperado).
 
 <img src="https://github.com/avargas20/MISO4208-202010/blob/master/static/wikipedia-mi_historial.png" width="300">
+
+## Diccionario de Datos
+
+Se generó una versión básica del diccionario de datos de acuerdo a los menús explorados:
+
+| Main            |        |              |
+|-----------------|--------|--------------|
+| search          | string | Not null     |
+
+| Join            |        |              |
+|-----------------|--------|--------------|
+| username        | string | Not null     |
+| password        | string | Not null     |
+
+| My Lists        |        |              |
+|-----------------|--------|--------------|
+| search          | string | Not null     |
+
+| History         |        |              |
+|-----------------|--------|--------------|
+| search          | string | Not null     |
