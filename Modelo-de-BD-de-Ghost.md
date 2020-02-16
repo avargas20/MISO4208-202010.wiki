@@ -1,0 +1,1 @@
+![Modelo de Base de Datos Ghost](https://github.com/avargas20/MISO4208-202010/blob/master/static/ghost_bd.png)
