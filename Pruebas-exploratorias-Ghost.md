@@ -35,5 +35,5 @@ El flujo de navegación en formato PDF se encuentra en el siguiente enlace:
 [Flujo Navegación Ghost](https://github.com/avargas20/MISO4208-202010/blob/master/static/ghost_Flujo_Navegacion.pdf)
 
 Por su parte, el modelo de dominio de la aplicación Ghost se encuentra en el siguiente enlace:
-[https://github.com/avargas20/MISO4208-202010/wiki/Modelo-de-BD-de-Ghost](Modelo de dominio Ghost)
+[Modelo de dominio Ghost](https://github.com/avargas20/MISO4208-202010/wiki/Modelo-de-BD-de-Ghost)
  
