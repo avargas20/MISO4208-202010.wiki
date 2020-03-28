@@ -7,4 +7,12 @@
 
 [Resumen Sprint 2](https://github.com/avargas20/MISO4208-202010/wiki/Resumen-Sprint-1)
 
-*** Sprint 3
+# Sprint 3
+
+## 1. Estrategia de pruebas
+* [Car report (Móvil)]()
+* [Wikipedia (Móvil)]()
+* [Ghost (Web)]()
+
+
+
