@@ -14,5 +14,9 @@
 * [Wikipedia (Móvil)]()
 * [Ghost (Web)]()
 
+## 2. Errores encontrados
+* [Car report (Móvil)]()
+* [Wikipedia (Móvil)]()
+* [Ghost (Web)]()
 
 
