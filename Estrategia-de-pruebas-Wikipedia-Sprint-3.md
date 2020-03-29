@@ -50,21 +50,11 @@ Se han identificado los siguientes grupos de características para ser probados 
 * Ingresar con una cuenta inválida
 * Salir
 
-Pantallas asociadas a esa funcionalidad:
-
-<img src="https://github.com/avargas20/MISO4208-202010/blob/master/static/wikipedia-1-login.png" width="300">
-<img src="https://github.com/avargas20/MISO4208-202010/blob/master/static/wikipedia-2-registro.png" width="300">
-<img src="https://github.com/avargas20/MISO4208-202010/blob/master/static/wikipedia-3-logout.png" width="300">
-
 ***
 
 ## 2. Búsqueda de artículos
 * Buscar algo que exista.
 * Buscar algo que no exista.
-
-Pantallas asociadas a esa funcionalidad:
-
-<img src="https://github.com/avargas20/MISO4208-202010/blob/master/static/wikipedia-4-buscar.png" width="300">
 
 ***
 
@@ -72,5 +62,3 @@ Pantallas asociadas a esa funcionalidad:
 * Una página se agrega al historial.
 * Remover una página del historial.
 
-<img src="https://github.com/avargas20/MISO4208-202010/blob/master/static/wikipedia-5-historia.png" width="300">
-<img src="https://github.com/avargas20/MISO4208-202010/blob/master/static/wikipedia-6-eliminar-historia.png" width="300">
