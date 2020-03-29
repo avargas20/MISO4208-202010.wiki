@@ -18,13 +18,15 @@ Se realiza reunión con el profesor Mario para mostrar avances y recibir retroal
 
 También se complementan las aplicaciones con el flujo de información entre sus respectivas pantallas, así como también un diccionario de datos inicial de los posibles datos de entrada de cada uno de sus respectivos campos.
 
-# Semana 5
+# Semana 5 (17 febrero - 23 febrero)
 
-# Semana 6
+# Semana 6 (24 febrero - 1 marzo)
 
-# Semana 7
+# Semana 7 (2 marzo - 8 marzo)
 
-# Semana 8
+# Semana 8 (9 marzo - 15 marzo)
+
+# Semana 9 (23 marzo - 29 marzo)
 
 En esta semana se agregaron nuevos Workers para la aplicación y se siguieron sumando scripts de pruebas para cada una de las herramientas.
 
