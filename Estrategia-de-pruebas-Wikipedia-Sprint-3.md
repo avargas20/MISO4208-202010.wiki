@@ -13,6 +13,7 @@ En este caso se tendrá en cuenta la aplicación disponible para Android. [Ver r
 |---------------------------------------------------------------------------------------------------|--------------------------|
 | Configurar ambiente de desarrollo (Android Studio) y estabilizar aplicación | 3                        |
 | Desarrollar los diferentes escenarios en calabash                                       | 8                        |
+| Encontrar errores en la aplicación                                       | 4                        |
 | Documentar los resultados                         | 3                        |
 
 
