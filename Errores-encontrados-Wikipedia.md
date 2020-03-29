@@ -15,4 +15,4 @@ A continuación se generó un gif mostrando el error:
 
 Bug reportado en Jira:
 
-[[imagenes/wikipedia/wikipedia-jira-pg6-1.gif]]
+[[imagenes/wikipedia/wikipedia-jira-pg6-1.jpg]]
