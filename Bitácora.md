@@ -20,11 +20,24 @@ También se complementan las aplicaciones con el flujo de información entre sus
 
 # Semana 5 (17 febrero - 23 febrero)
 
+Se inició con la implementación de la UI que permitiría la funcionalidad del proyecto. Para este propósito se plantea el uso de Django como back end y HMTL con Bootstrap y JS para el front end.
+La capa de persistencia se manejará localmente en la etapa inicial del proyecto, se plantea un cambio a RDS de AWS en el futuro.
+Se realizó la primera entrega del proyecto.
+
 # Semana 6 (24 febrero - 1 marzo)
+
+Se agrega el primer worker a las capacidades de la aplicación. Este worker estará encargado de los trabajos que sean para la herramienta Cypress.
+El almacenamiento de los scripts está haciéndose localmente, aunque planeamos que más adelante puede ser en un S3 bucket.
 
 # Semana 7 (2 marzo - 8 marzo)
 
+Se agregaron scripts para las diferentes herramientas a probar.
+Estos fueron generados para la herramienta Cypress.
+Se realizaron ajustes generales en las pantallas para mejorar las funcionalidades.
+
 # Semana 8 (9 marzo - 15 marzo)
+
+No se realizaron avances significativos pues el tiempo fue dedicado a realizar el parcial practico.
 
 # Semana 9 (23 marzo - 29 marzo)
 
