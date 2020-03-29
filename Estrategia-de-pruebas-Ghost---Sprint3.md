@@ -12,7 +12,7 @@ Ghost es una solución de gestión de contenidos basado en NodeJS, con multitud 
 |---------------------------------------------------------------------------------------------------|--------------------------|
 | Realizar los scripts para pruebas E2E en Puppeteer                                                | 4                        |
 | Realizar los scripts para pruebas E2E en Cypress                                                  | 4                        |
-| Realizar scripts para pruebas aleatorias   en Cypress                                             | 1                      |
+| Realizar scripts para pruebas aleatorias   en Cypress                                             | 4                      |
 | Identificar y reportar errores                                                                    | 2                        |
 | Documentación en la wiki de las características "core" que serán probadas                         | 2                        |
 
