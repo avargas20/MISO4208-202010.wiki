@@ -12,3 +12,7 @@ Los pasos para replicar el error son:
 A continuación se generó un gif mostrando el error:
 
 [[imagenes/wikipedia/wikipedia-error-1.gif]]
+
+Bug reportado en Jira:
+
+[[imagenes/wikipedia/wikipedia-jira-pg6-1.gif]]
