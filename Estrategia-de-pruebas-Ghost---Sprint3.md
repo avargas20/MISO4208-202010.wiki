@@ -20,8 +20,9 @@ Ghost es una solución de gestión de contenidos basado en NodeJS, con multitud 
 
 ## Infraestructura disponible
 Para las pruebas de esta aplicación se cuenta con un PC de las siguientes características:
-* 1 Instancia EC2 con la aplicación desplegada
-* 1 Cola SQS
+
+* 1 Instancia Amazon EC2 con la aplicación desplegada
+
 * 1 Computador IMac
 
 | SO         | macOS Mojave                   |
@@ -36,11 +37,12 @@ Para las pruebas de esta aplicación se cuenta con un PC de las siguientes carac
 * Puppeteer
 
 # Objetivos del proceso de pruebas.
-* Aplicar pruebas E2E con Cypress y Puppeteer para identificar fallas en el sistema.
-* Aplicar pruebas aleatorias en la aplicación para identificar fallas en el sistema.
+* Aplicar pruebas E2E con Cypress y Puppeteer a las principales funcionalidades de la aplicación.
+* Identificar posibles fallos en la aplicación.
+* Realizar pruebas aleatorias a través de monkeys con Cypress.
 
 # Funcionalidades a probar
-Para la aplicación web Ghost se identifican los siguientes grupos de características y pruebas para aplicar:
+Para la aplicación web Ghost se identifican los siguientes grupos de características y escenarios:
 
 ### 1. Login
 Descripción de las pruebas:
