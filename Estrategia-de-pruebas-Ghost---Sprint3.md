@@ -10,12 +10,11 @@ Ghost es una solución de gestión de contenidos basado en NodeJS, con multitud 
 
 | Actividad                                                                                         | Tiempo invertido (horas) |
 |---------------------------------------------------------------------------------------------------|--------------------------|
-| Adecuación de ambiente de desarrollo (NodeJs) | 1                        |
-| Clonar y montar código de la aplicación                                                           | 0.5                      |
-| Análisis del código de la aplicación                                                              | 3                        |
-| Probar todas las distintas características de la aplicación                                       | 1                        |
-| Seleccionar características "core" que serán probadas                                             | 1                      |
-| Documentación en la wiki de las características "core" que serán probadas                         | 3                        |
+| Realizar los scripts para pruebas E2E en Puppeteer                                                | 4                        |
+| Realizar los scripts para pruebas E2E en Cypress                                                  | 4                        |
+| Realizar scripts para pruebas aleatorias   en Cypress                                             | 1                      |
+| Identificar y reportar errores                                                                    | 2                        |
+| Documentación en la wiki de las características "core" que serán probadas                         | 2                        |
 
 
 ## Infraestructura disponible
@@ -38,7 +37,7 @@ Para las pruebas de esta aplicación se cuenta con un PC de las siguientes carac
 
 # Objetivos del proceso de pruebas.
 * Aplicar pruebas E2E con Cypress y Puppeteer a las principales funcionalidades de la aplicación.
-* Identificar posibles fallos en la aplicación.
+* Identificar errores en la aplicación.
 * Realizar pruebas aleatorias a través de monkeys con Cypress.
 
 # Funcionalidades a probar
