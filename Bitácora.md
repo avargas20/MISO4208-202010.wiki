@@ -4,7 +4,7 @@ Se realiza una reunión grupal donde se decide que cada miembro el grupo hará p
 
 1. [Car Report (Móvil)](https://github.com/avargas20/MISO4208-202010/wiki/Car-Report)
 2. [Ghost (Web)](https://github.com/avargas20/MISO4208-202010/wiki/Ghost)
-3. [Wikipedia (Móvil)] (https://github.com/avargas20/MISO4208-202010/wiki/Wikipedia)
+3. [Wikipedia (Móvil)](https://github.com/avargas20/MISO4208-202010/wiki/Wikipedia)
 
 Para cada una de las anteriores se descarga el código, se estabiliza en los equipos y se hace un recorrido sobre las principales funcionalidades de la aplicación.
 
