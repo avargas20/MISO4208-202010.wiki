@@ -1,4 +1,4 @@
-# Error 1. Crear nueva lista desde artículo consultada
+# Error 1. Crear nueva lista desde artículo consultado
 
 El error encontrado en Wikipedia se genera cuando queremos crear una nueva lista desde la pantalla de un artículo. 
 
