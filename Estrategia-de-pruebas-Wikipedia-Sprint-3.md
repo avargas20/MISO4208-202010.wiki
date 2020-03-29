@@ -63,3 +63,9 @@ Se han identificado los siguientes grupos de características para ser probados 
 * Una página se agrega al historial.
 * Remover una página del historial.
 
+***
+
+## 4. Lista
+* Agregar un artículo a una lista
+* Remover un artículo de la lista.
+
