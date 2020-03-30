@@ -51,27 +51,13 @@ Para la aplicación móvil Car Report se realizaron pruebas manuales para entend
 * Indicar kilometraje inicial
 * Indicar si se encuentra activo o inactivo
 
-Pantallas asociadas a esta funcionalidad:
-
-![](https://github.com/avargas20/MISO4208-202010/blob/master/static/carreport-agregarvehiculo.png)
-
-
 ### 2. Agregar un nuevo evento del vehículo, acciones a probar:
 * Agregar un ingreso
 * Agregar un gasto
 * Agregar reporte de combustible
-
-Pantallas asociadas a esta funcionalidad
-
-![](https://github.com/avargas20/MISO4208-202010/blob/master/static/carreport-agregarevento.png)
-
 
 ### 3. Visualización de reportes, acciones a probar:
 * Visualizar reporte de consumo de combustible
 * Visualizar reporte de precio invertido en combustible
 * Visualizar reporte de distancia recorrida
 * Visualizar reporte de costos generales del vehiculo
-
-Pantallas asociadas a esta funcionalidad
-
-![](https://github.com/avargas20/MISO4208-202010/blob/master/static/carreport-verreportes.png)
