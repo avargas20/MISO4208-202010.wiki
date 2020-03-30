@@ -31,6 +31,15 @@ Para las pruebas de esta aplicación se cuenta con un PC de las siguientes carac
 | Memoria    | 8 GB 1867 MHz DDR3             |
 | Gráficos   | Intel HD Graphics 6000 1536 MB |
 
+* Computador Windows
+
+| SO         | Windows 10 Home                |
+|------------|--------------------------------|
+| Versión    | Home                           |
+| Procesador | 2,6 GHz Intel Core i7          |
+| Memoria    | 12 GB 1867 MHz DDR3            |
+| Gráficos   | Nvidia Geforce                 |
+
 ## Posibles herramientas a usar
 * Cypress
 * Puppeteer
