@@ -52,8 +52,7 @@ Para las pruebas de esta aplicación se cuenta con un PC de las siguientes carac
 # Funcionalidades a probar
 Para la aplicación web Ghost se identifican los siguientes grupos de características y escenarios:
 
-### 1. Login ([Ver script](Scripts/Scripts-Puppeteer-Ghost/login.test.js))
-
+### 1. Login 
 
 Descripción de las pruebas:
 
@@ -62,27 +61,46 @@ Descripción de las pruebas:
 * Login sin ingresar datos
 * Login válido
 
-### 2. Post
+([Ver script](Scripts/Scripts-Puppeteer-Ghost/login.test.js))
+
+***
+
+### 2. Post 
 Descripción de las pruebas:
 * Crear post (borrador)
 * Crear post (publicado)
 * Eliminar post 
 * Ordenar post por el más reciente
 
-### 3. Página
+([Ver script](Scripts/Scripts-Puppeteer-Ghost/posts.test.js))
+
+***
+
+### 3. Página 
 Descripción de las pruebas:
 * Crear página (borrador)
 * Crear página (publicada)
 * Eliminar página 
 * Ordenar página por la más reciente
 
-### 4. Tag:
+([Ver script](Scripts/Scripts-Puppeteer-Ghost/pages.test.js))
+
+***
+
+### 4. Tag 
 Descripción de las pruebas:
 * Crear tag (nombre extra largo)
 * Crear tag (Sólo titulo)
 * Eliminar tag
 * Editar tag (con imagen png)
 
-### 5. Filtros:
+([Ver script](Scripts/Scripts-Puppeteer-Ghost/tags.test.js))
+
+***
+
+### 5. Filtros 
+Descripción de las pruebas:
 * Filtrar post por autor
 * Filtrar página por autor
+
+([Ver script](Scripts/Scripts-Puppeteer-Ghost/filter.test.js))
