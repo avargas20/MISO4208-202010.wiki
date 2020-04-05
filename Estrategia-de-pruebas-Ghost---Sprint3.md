@@ -62,27 +62,27 @@ Descripción de las pruebas:
 * Login sin ingresar datos
 * Login válido
 
-### 2. Post
+### 2. Post ([Ver script](Scripts/Scripts-Puppeteer-Ghost/posts.test.js))
 Descripción de las pruebas:
 * Crear post (borrador)
 * Crear post (publicado)
 * Eliminar post 
 * Ordenar post por el más reciente
 
-### 3. Página
+### 3. Página ([Ver script](Scripts/Scripts-Puppeteer-Ghost/pages.test.js))
 Descripción de las pruebas:
 * Crear página (borrador)
 * Crear página (publicada)
 * Eliminar página 
 * Ordenar página por la más reciente
 
-### 4. Tag:
+### 4. Tag ([Ver script](Scripts/Scripts-Puppeteer-Ghost/tags.test.js))
 Descripción de las pruebas:
 * Crear tag (nombre extra largo)
 * Crear tag (Sólo titulo)
 * Eliminar tag
 * Editar tag (con imagen png)
 
-### 5. Filtros:
+### 5. Filtros ([Ver script](Scripts/Scripts-Puppeteer-Ghost/filters.test.js))
 * Filtrar post por autor
 * Filtrar página por autor
