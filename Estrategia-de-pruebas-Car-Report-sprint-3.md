@@ -73,6 +73,8 @@ Para la aplicación móvil Car Report se realizaron pruebas manuales para entend
 
 [Script de Calabash - Agregar tipo combustible](Scripts/Scripts-calabash-CarReport/agregar_tipo_combustible.feature "Script de Calabash - Agregar tipo combustible")
 
+***
+
 ### 6. Cambiar ajustes generales:
 
 [Script de Calabash - Cambiar ajustes generales](Scripts/Scripts-calabash-CarReport/cambiar_ajustes_generales.feature "Script de Calabash - Cambiar ajustes generales")
