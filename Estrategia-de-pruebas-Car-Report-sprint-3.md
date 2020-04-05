@@ -49,17 +49,25 @@ Para la aplicación móvil Car Report se realizaron pruebas manuales para entend
 
 [Script de Calabash - Agregar combustible](Scripts/Scripts-calabash-CarReport/agregar_combustible.feature "Script de Calabash - Agregar combustible")
 
+***
+
 ### 2. Agregar gasto:
 
 [Script de Calabash - Agregar gasto](Scripts/Scripts-calabash-CarReport/agregar_gasto.feature "Script de Calabash - Agregar gasto")
+
+***
 
 ### 3. Agregar ingreso:
 
 [Script de Calabash - Agregar ingreso](Scripts/Scripts-calabash-CarReport/agregar_ingreso.feature "Script de Calabash - Agregar ingreso")
 
+***
+
 ### 4. Agregar recordatorio:
 
 [Script de Calabash - Agregar recordatorio](Scripts/Scripts-calabash-CarReport/agregar_recordatorio.feature "Script de Calabash - Agregar recordatorio")
+
+***
 
 ### 5. Agregar tipo combustible:
 
@@ -69,32 +77,48 @@ Para la aplicación móvil Car Report se realizaron pruebas manuales para entend
 
 [Script de Calabash - Cambiar ajustes generales](Scripts/Scripts-calabash-CarReport/cambiar_ajustes_generales.feature "Script de Calabash - Cambiar ajustes generales")
 
+***
+
 ### 7. Crear demo data:
 [Script de Calabash - Crear demo data](Scripts/Scripts-calabash-CarReport/crear_demo_data.feature "Script de Calabash - Crear demo data")
+
+***
 
 ### 8. Crear respaldo:
 
 [Script de Calabash - Crear respaldo](Scripts/Scripts-calabash-CarReport/crear_respaldo.feature "Script de Calabash - Crear respaldo")
 
+***
+
 ### 9. Eliminar vehículo:
 
 [Script de Calabash - Eliminar vehículo](Scripts/Scripts-calabash-CarReport/eliminar_vehiculo.feature "Script de Calabash - Eliminar vehiculo")
+
+***
 
 ### 10. Exportar CSV:
 
 [Script de Calabash - Exportar CSV](Scripts/Scripts-calabash-CarReport/exportar_CSV.feature "Script de Calabash - Exportar CSV")
 
+***
+
 ### 11. Modificar vehículo:
 
 [Script de Calabash - Modificar vehículo](Scripts/Scripts-calabash-CarReport/modificar_vehiculo.feature "Script de Calabash - Modificar vehículo")
+
+***
 
 ### 12. Acerca de:
 
 [Script de Calabash - Acerca de](Scripts/Scripts-calabash-CarReport/pantalla_about.feature "Script de Calabash - Acerca de")
 
+***
+
 ### 13. Ayuda:
 
 [Script de Calabash - Ayuda](Scripts/Scripts-calabash-CarReport/pantalla_ayuda.feature "Script de Calabash - Ayuda")
+
+***
 
 ### 14. Registrar vehículo:
 
