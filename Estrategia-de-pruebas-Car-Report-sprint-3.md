@@ -45,19 +45,58 @@ En este se instalarán emuladores de Android para realizar las pruebas, teniendo
 
 Para la aplicación móvil Car Report se realizaron pruebas manuales para entender la aplicación, a partir de estas pudimos identificar los siguientes grupos de "features" a probar, así como los pasos para realizarlos:
 
-### 1. Agregar un nuevo vehiculo, acciones a probar:
-* Indicar nombre
-* Indicar color para identificarlo dentro de la app
-* Indicar kilometraje inicial
-* Indicar si se encuentra activo o inactivo
+### 1. Agregar combustuble:
 
-### 2. Agregar un nuevo evento del vehículo, acciones a probar:
-* Agregar un ingreso
-* Agregar un gasto
-* Agregar reporte de combustible
+[Script de Calabash - Agregar combustible](Scripts/Scripts-calabash-CarReport/agregar_combustible.feature "Script de Calabash - Agregar combustible")
 
-### 3. Visualización de reportes, acciones a probar:
-* Visualizar reporte de consumo de combustible
-* Visualizar reporte de precio invertido en combustible
-* Visualizar reporte de distancia recorrida
-* Visualizar reporte de costos generales del vehiculo
+### 2. Agregar gasto:
+
+[Script de Calabash - Agregar gasto](Scripts/Scripts-calabash-CarReport/agregar_gasto.feature "Script de Calabash - Agregar gasto")
+
+### 3. Agregar ingreso:
+
+[Script de Calabash - Agregar ingreso](Scripts/Scripts-calabash-CarReport/agregar_ingreso.feature "Script de Calabash - Agregar ingreso")
+
+### 4. Agregar recordatorio:
+
+[Script de Calabash - Agregar recordatorio](Scripts/Scripts-calabash-CarReport/agregar_recordatorio.feature "Script de Calabash - Agregar recordatorio")
+
+### 5. Agregar tipo combustible:
+
+[Script de Calabash - Agregar tipo combustible](Scripts/Scripts-calabash-CarReport/agregar_tipo_combustible.feature "Script de Calabash - Agregar tipo combustible")
+
+### 6. Cambiar ajustes generales:
+
+[Script de Calabash - Cambiar ajustes generales](Scripts/Scripts-calabash-CarReport/cambiar_ajustes_generales.feature "Script de Calabash - Cambiar ajustes generales")
+
+### 7. Crear demo data:
+[Script de Calabash - Crear demo data](Scripts/Scripts-calabash-CarReport/crear_demo_data.feature "Script de Calabash - Crear demo data")
+
+### 8. Crear respaldo:
+
+[Script de Calabash - Crear respaldo](Scripts/Scripts-calabash-CarReport/crear_respaldo.feature "Script de Calabash - Crear respaldo")
+
+### 9. Eliminar vehículo:
+
+[Script de Calabash - Eliminar vehículo](Scripts/Scripts-calabash-CarReport/eliminar_vehiculo.feature "Script de Calabash - Eliminar vehiculo")
+
+### 10. Exportar CSV:
+
+[Script de Calabash - Exportar CSV](Scripts/Scripts-calabash-CarReport/exportar_CSV.feature "Script de Calabash - Exportar CSV")
+
+### 11. Modificar vehículo:
+
+[Script de Calabash - Modificar vehículo](Scripts/Scripts-calabash-CarReport/modificar_vehiculo.feature "Script de Calabash - Modificar vehículo")
+
+### 12. Acerca de:
+
+[Script de Calabash - Acerca de](Scripts/Scripts-calabash-CarReport/pantalla_about.feature "Script de Calabash - Acerca de")
+
+### 13. Ayuda:
+
+[Script de Calabash - Ayuda](Scripts/Scripts-calabash-CarReport/pantalla_ayuda.feature "Script de Calabash - Ayuda")
+
+### 14. Registrar vehículo:
+
+[Script de Calabash - Registrar vehículo](Scripts/Scripts-calabash-CarReport/registrar_vehiculo.feature "Script de Calabash - Registrar vehículo")
+
