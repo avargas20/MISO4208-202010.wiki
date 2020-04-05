@@ -52,7 +52,7 @@ Para las pruebas de esta aplicación se cuenta con un PC de las siguientes carac
 # Funcionalidades a probar
 Para la aplicación web Ghost se identifican los siguientes grupos de características y escenarios:
 
-### 1. Login ([Ver script](Scripts/Scripts-Puppeteer-Ghost/login.test.js "Script de Puppeteer - Login"))
+### 1. Login ([Ver script](Scripts/Scripts-Puppeteer-Ghost/login.test.js))
 
 
 Descripción de las pruebas:
