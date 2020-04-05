@@ -13,6 +13,4 @@ A continuación se generó un gif mostrando el error:
 
 [[imagenes/wikipedia/wikipedia-error-1.gif]]
 
-Bug reportado en Jira:
-
-[[imagenes/wikipedia/wikipedia-jira-pg6-1.jpg]]
+Bug reportado en Jira: [seguir enlace](https://miso4208.atlassian.net/browse/PG6-1?atlOrigin=eyJpIjoiY2UzNzI0NTk2YTJkNDBlNzk0ZDAyMzc4N2IwMjkwMTMiLCJwIjoiaiJ9)
