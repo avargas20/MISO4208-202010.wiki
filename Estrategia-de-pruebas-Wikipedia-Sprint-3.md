@@ -53,7 +53,7 @@ Se han identificado los siguientes grupos de características para ser probados 
 
 Script de Calabash:
 
-[[Scripts/Scripts-calabash-Wikipedia/wikipedia_login.feature]]
+[Scripts/Scripts-calabash-Wikipedia/wikipedia_login.feature]
 
 
 ***
