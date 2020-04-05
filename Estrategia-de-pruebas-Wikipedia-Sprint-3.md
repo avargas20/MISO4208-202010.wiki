@@ -51,6 +51,11 @@ Se han identificado los siguientes grupos de características para ser probados 
 * Ingresar con una cuenta inválida
 * Salir
 
+Script de Calabash:
+
+[[Scripts/Scripts calabash Wikipedia/wikipedia_login.feature]]
+
+
 ***
 
 ## 2. Búsqueda de artículos
@@ -68,4 +73,32 @@ Se han identificado los siguientes grupos de características para ser probados 
 ## 4. Lista
 * Agregar un artículo a una lista
 * Remover un artículo de la lista.
+
+
+***
+
+## 5. Ajustes
+* Cambiar tema de la aplicación
+
+***
+
+## 6. Notificaciones
+* Ver mensaje recibido
+***
+
+## 7. Acerca de
+* Visualizar información sobre Wikipedia
+
+***
+
+## 8. Configuración
+* Eliminar de la vista principal la sección de noticias
+
+***
+
+## 9. Ediciones sugeridas
+* Visualizar las ediciones sugeridas
+
+
+
 
