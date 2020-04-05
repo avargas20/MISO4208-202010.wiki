@@ -51,10 +51,7 @@ Se han identificado los siguientes grupos de características para ser probados 
 * Ingresar con una cuenta inválida
 * Salir
 
-Script de Calabash:
-
 [Script de Calabash - Login](Scripts/Scripts-calabash-Wikipedia/wikipedia_login.feature "Script de Calabash - Login")
-
 
 ***
 
@@ -62,11 +59,15 @@ Script de Calabash:
 * Buscar algo que exista.
 * Buscar algo que no exista.
 
+[Script de Calabash - Búsqueda de artículos](Scripts/Scripts-calabash-Wikipedia/wikipedia_search.feature "Script de Calabash - Búsqueda de artículos")
+
 ***
 
 ## 3. Historial
 * Una página se agrega al historial.
 * Remover una página del historial.
+
+[Script de Calabash - Historial](Scripts/Scripts-calabash-Wikipedia/wikipedia_history.feature "Script de Calabash - Historial")
 
 ***
 
@@ -74,31 +75,42 @@ Script de Calabash:
 * Agregar un artículo a una lista
 * Remover un artículo de la lista.
 
+[Script de Calabash - Lista](Scripts/Scripts-calabash-Wikipedia/wikipedia_list.feature "Script de Calabash - Lista")
 
 ***
 
 ## 5. Ajustes
 * Cambiar tema de la aplicación
 
+[Script de Calabash - Ajuste](Scripts/Scripts-calabash-Wikipedia/wikipedia_settings.feature "Script de Calabash - Ajustes")
+
 ***
 
 ## 6. Notificaciones
 * Ver mensaje recibido
+
+[Script de Calabash - Notificaciones](Scripts/Scripts-calabash-Wikipedia/wikipedia_notifications.feature "Script de Calabash - Notificaciones")
+
 ***
 
 ## 7. Acerca de
 * Visualizar información sobre Wikipedia
+
+[Script de Calabash - Acerca de](Scripts/Scripts-calabash-Wikipedia/wikipedia_about.feature "Script de Calabash - Acerca de")
 
 ***
 
 ## 8. Configuración
 * Eliminar de la vista principal la sección de noticias
 
+[Script de Calabash - Configuración](Scripts/Scripts-calabash-Wikipedia/wikipedia_configure.feature "Script de Calabash - Configuración")
+
 ***
 
 ## 9. Ediciones sugeridas
 * Visualizar las ediciones sugeridas
 
+[Script de Calabash - Ediciones sugeridas](Scripts/Scripts-calabash-Wikipedia/wikipedia_edit.feature "Script de Calabash - Ediciones sugeridas")
 
 
 
