@@ -99,6 +99,7 @@ Descripción de las pruebas:
 ***
 
 ### 5. Filtros 
+Descripción de las pruebas:
 * Filtrar post por autor
 * Filtrar página por autor
 
