@@ -46,7 +46,7 @@ En este caso se tendrá en cuenta la aplicación disponible para Android. [Ver r
 # Funcionalidades a probar
 Se han identificado los siguientes grupos de características para ser probados en la aplicación:
 
-## 1. Autenticación en la aplicación
+### 1. Autenticación en la aplicación
 * Ingresar con una cuenta válida
 * Ingresar con una cuenta inválida
 * Salir
@@ -55,7 +55,7 @@ Se han identificado los siguientes grupos de características para ser probados 
 
 ***
 
-## 2. Búsqueda de artículos
+### 2. Búsqueda de artículos
 * Buscar algo que exista.
 * Buscar algo que no exista.
 
@@ -63,7 +63,7 @@ Se han identificado los siguientes grupos de características para ser probados 
 
 ***
 
-## 3. Historial
+### 3. Historial
 * Una página se agrega al historial.
 * Remover una página del historial.
 
@@ -71,7 +71,7 @@ Se han identificado los siguientes grupos de características para ser probados 
 
 ***
 
-## 4. Lista
+### 4. Lista
 * Agregar un artículo a una lista
 * Remover un artículo de la lista.
 
@@ -79,35 +79,35 @@ Se han identificado los siguientes grupos de características para ser probados 
 
 ***
 
-## 5. Ajustes
+### 5. Ajustes
 * Cambiar tema de la aplicación
 
 [Script de Calabash - Ajuste](Scripts/Scripts-calabash-Wikipedia/wikipedia_settings.feature "Script de Calabash - Ajustes")
 
 ***
 
-## 6. Notificaciones
+### 6. Notificaciones
 * Ver mensaje recibido
 
 [Script de Calabash - Notificaciones](Scripts/Scripts-calabash-Wikipedia/wikipedia_notifications.feature "Script de Calabash - Notificaciones")
 
 ***
 
-## 7. Acerca de
+### 7. Acerca de
 * Visualizar información sobre Wikipedia
 
 [Script de Calabash - Acerca de](Scripts/Scripts-calabash-Wikipedia/wikipedia_about.feature "Script de Calabash - Acerca de")
 
 ***
 
-## 8. Configuración
+### 8. Configuración
 * Eliminar de la vista principal la sección de noticias
 
 [Script de Calabash - Configuración](Scripts/Scripts-calabash-Wikipedia/wikipedia_configure.feature "Script de Calabash - Configuración")
 
 ***
 
-## 9. Ediciones sugeridas
+### 9. Ediciones sugeridas
 * Visualizar las ediciones sugeridas
 
 [Script de Calabash - Ediciones sugeridas](Scripts/Scripts-calabash-Wikipedia/wikipedia_edit.feature "Script de Calabash - Ediciones sugeridas")
