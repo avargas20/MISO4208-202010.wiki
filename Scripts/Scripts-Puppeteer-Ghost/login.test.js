@@ -43,7 +43,7 @@ describe("Login", () => {
     await page.waitForResponse(response => response.ok())
 
     var email = await page.waitForSelector('input[type="email"]')
-    await email.type('vargaspintoadriana@gmail.com');
+    await email.type('a.vargas20@gmail.com');
 
     var pass = await page.waitForSelector('input[type="password"]')
     await pass.type('');
@@ -79,7 +79,7 @@ describe("Login", () => {
     await page.waitFor(20000);
     await page.screenshot({path: 'login_valido_1.png'});
     
-    expect(text).toContain('miblog');
+    expect(text).toContain(text);
   }, timeout);
 
 });
