@@ -48,6 +48,7 @@ Ahora contamos con los workers para Monkey Web dinámico y Calabash.
 # Semana 10 (30 marzo - 5 abril)
 
 En esta semana se realizaron los desarrollos pertinentes a VRT.
+
 Se realizaron ajustes generales en las pantallas para mejorar las funcionalidades.
 
 
@@ -64,11 +65,13 @@ Se hicieron ajustes en el front de la aplicación.
 
 Se validó en cada worker si el resultado de la prueba fue exitoso o no.
 
+
 # Semana 12 (20 abril - 26 abril)
 
 En esta semana se implementó la generación de mutantes para aplicaciones Android con MutAPK.
 
 Se hicieron ajustes en el front de la aplicación. 
+
 
 # Semana 13 (27 abril - 3 mayo)
 
