@@ -45,4 +45,18 @@ En esta semana se agregaron nuevos Workers para la aplicación y se siguieron su
 
 Ahora contamos con los workers para Monkey Web dinámico y Calabash.
 
-Se agregaron 
+# Semana 11 (6 abril - 12 abril)
+
+En esta semana se trabajó en mostrar los resultados de las pruebas en la aplicación. Se logró mostrar:
+1. Screenshots
+2. Videos de Cypress
+3. Logs de Calabash y Monkeys
+4. Imágenes de VRT
+
+
+# Semana 12 (13 abril - 19 abril)
+
+En esta semana se desarrolló mostrar los resultados de reportes HTML en la aplicación. Se hicieron ajustes en el front de la aplicación. También se validó en cada worker si el resultado de la prueba fue exitoso o no.
+
+
+# Semana 13 (20 abril - 26 abril)
