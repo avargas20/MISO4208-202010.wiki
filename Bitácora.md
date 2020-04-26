@@ -49,6 +49,8 @@ Ahora contamos con los workers para Monkey Web dinámico y Calabash.
 
 En esta semana se realizaron los desarrollos pertinentes a VRT.
 
+Se reportaron errores encontrados en las aplicaciones Wikipedia, Ghost y CarReport.
+
 Se realizaron ajustes generales en las pantallas para mejorar las funcionalidades.
 
 
@@ -60,6 +62,8 @@ En esta semana se trabajó en mostrar los resultados de las pruebas en la aplica
 3. Logs de Calabash y Monkeys
 4. Imágenes de VRT
 5. Reportes HTML
+
+Se diseñó un modelo para reportar los errores de las aplicaciones.
 
 Se hicieron ajustes en el front de la aplicación. 
 
