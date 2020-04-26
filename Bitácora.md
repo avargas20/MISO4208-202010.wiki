@@ -45,18 +45,30 @@ En esta semana se agregaron nuevos Workers para la aplicación y se siguieron su
 
 Ahora contamos con los workers para Monkey Web dinámico y Calabash.
 
-# Semana 11 (6 abril - 12 abril)
+# Semana 10 (30 marzo - 5 abril)
+
+En esta semana se realizaron los desarrollos pertinentes a VRT.
+Se realizaron ajustes generales en las pantallas para mejorar las funcionalidades.
+
+
+# Semana 11 (13 abril - 19 abril)
 
 En esta semana se trabajó en mostrar los resultados de las pruebas en la aplicación. Se logró mostrar:
 1. Screenshots
 2. Videos de Cypress
 3. Logs de Calabash y Monkeys
 4. Imágenes de VRT
+5. Reportes HTML
 
+Se hicieron ajustes en el front de la aplicación. 
+Se validó en cada worker si el resultado de la prueba fue exitoso o no.
 
-# Semana 12 (13 abril - 19 abril)
+# Semana 12 (20 abril - 26 abril)
 
-En esta semana se desarrolló mostrar los resultados de reportes HTML en la aplicación. Se hicieron ajustes en el front de la aplicación. También se validó en cada worker si el resultado de la prueba fue exitoso o no.
+En esta semana se implementó la generación de mutantes para aplicaciones Android con MutAPK
+Se hicieron ajustes en el front de la aplicación. 
 
+# Semana 13 (27 abril - 3 mayo)
 
-# Semana 13 (20 abril - 26 abril)
+Esta semana se avanzó con mostrar en la aplicación un resumen de las mutaciones realizadas
+Se hicieron ajustes en el front de la aplicación. 
