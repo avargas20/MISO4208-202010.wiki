@@ -12,7 +12,7 @@
 
 # Sprint 4
 
-([Formato para reporte de errores](Formatos/formato_reporte_de_errores.docx))
+[Formato para reporte de errores](Formatos/formato_reporte_de_errores.docx)
 
 ## 1. Estrategia de pruebas
 * [Car report (Móvil)](https://github.com/avargas20/MISO4208-202010/wiki/Estrategia-de-pruebas-Car-Report-sprint-4)
