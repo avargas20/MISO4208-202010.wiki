@@ -8,7 +8,7 @@ Car Report es una aplicación Android que permite administrar los costos de un v
 
 | Actividad                                                                                         | Tiempo invertido (horas) |
 |---------------------------------------------------------------------------------------------------|--------------------------|
-| Generar mutantes para la aplicación mediante MutApk | 8                        |
+| Generar mutantes para la aplicación mediante MutApk | 10                        |
 
 
 ## Infraestructura disponible
