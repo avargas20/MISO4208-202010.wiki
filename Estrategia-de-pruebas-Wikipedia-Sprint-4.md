@@ -35,7 +35,8 @@ En este caso se tendrá en cuenta la aplicación disponible para Android. [Ver r
 
 # Objetivos del proceso de pruebas.
 
-* Generar mutantes con mínimo 4 operadores con MutAPK
+* Generar mutantes de la aplicación a partir de los operadores seleccionados.
+* Listar información de las mutaciones realizadas.
 
 # Niveles y tipos de pruebas
 
