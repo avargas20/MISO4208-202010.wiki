@@ -50,5 +50,5 @@
 
 # Tipos y niveles de pruebas
 
-Nivel de prueba: aceptación
-Tipo de prueba: E2E
+* Nivel: aceptación
+* Tipo: E2E
