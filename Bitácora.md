@@ -56,12 +56,14 @@ Se realizaron ajustes generales en las pantallas para mejorar las funcionalidade
 
 # Semana 11 (13 abril - 19 abril)
 
-En esta semana se trabajó en mostrar los resultados de las pruebas en la aplicación. Se logró mostrar:
+En esta semana se trabajó en mostrar los resultados de las pruebas en la aplicación. Visualizando:
 1. Screenshots
 2. Videos de Cypress
 3. Logs de Calabash y Monkeys
 4. Imágenes de VRT
 5. Reportes HTML
+
+Se implementó worker para Cucumber.
 
 Se diseñó plantilla para reporte de errores.
 
