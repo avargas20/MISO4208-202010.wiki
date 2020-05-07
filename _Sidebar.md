@@ -16,4 +16,11 @@
 * [Wikipedia (Móvil)](https://github.com/avargas20/MISO4208-202010/wiki/Estrategia-de-pruebas-Wikipedia-Sprint-4)
 * [Ghost (Web)](https://github.com/avargas20/MISO4208-202010/wiki/Estrategia-de-pruebas-Ghost---Sprint4)
 
+
+***
+
+### Errores encontrados
+* [Wikipedia (Móvil)](https://github.com/avargas20/MISO4208-202010/wiki/Errores-encontrados-Wikipedia)
+* [Ghost (Web)](https://github.com/avargas20/MISO4208-202010/wiki/Errores-encontrados-Ghost)
+
 [Formato para reporte de errores](Formatos/formato_reporte_de_errores.docx)
