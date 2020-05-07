@@ -3,7 +3,7 @@ Car Report es una aplicación Android que permite administrar los costos de un v
 
 # Contexto de ejecución de las pruebas
 ## Presupuesto de pruebas
-* **Recurso Humano:** 1 ingeniero.
+* **Recurso Humano:** 1 tester.
 * **Tiempo:**
 Los tiempos invertidos y el detalle de cada actividad fueron los siguientes:
 
