@@ -5,15 +5,12 @@ Ghost es una solución de gestión de contenidos basado en NodeJS, con multitud 
 
 # Contexto de ejecución del proceso de pruebas
 ## Presupuesto de pruebas
-* **Recurso Humano:** 2 ingenieros de prueba.
-* **Tiempo:** Los tiempos invertidos y el detalle de cada actividad fueron los siguientes:
+* **Recurso Humano:** 1 tester.
+* **Tiempo:**
 
 | Actividad                                                                                         | Tiempo invertido (horas) |
 |---------------------------------------------------------------------------------------------------|--------------------------|
-| Realizar los scripts para pruebas BDT en Cucumber                                                | 4                        |
-| Implementar worker para Cucumber                                                 | 12                        |
-| Implementar generación de datos                                                 | 12                        |
-
+| Generar mutantes para la aplicación mediante Stryker | 8                        |
 
 ## Infraestructura disponible
 Para las pruebas de esta aplicación se cuenta con un PC de las siguientes características:
