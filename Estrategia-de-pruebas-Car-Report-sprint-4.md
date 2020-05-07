@@ -8,11 +8,12 @@ Car Report es una aplicación Android que permite administrar los costos de un v
 
 | Actividad                                                                                         | Tiempo invertido (horas) |
 |---------------------------------------------------------------------------------------------------|--------------------------|
-| Generar mutantes para la aplicación mediante MutApk | 10                        |
+| Generar mutantes para la aplicación mediante MutApk | 8                        |
 
 
 ## Infraestructura disponible
-Para las pruebas de esta aplicación se cuenta con un PC de las siguientes características:
+
+* Portátil:
 
 | Característica      | Descripción                                                                 |
 |---------------------|-----------------------------------------------------------------------------|
@@ -23,20 +24,17 @@ Para las pruebas de esta aplicación se cuenta con un PC de las siguientes carac
 | Memory              | 16384MB RAM                                                                 |
 | Available OS Memory | 16226MB RAM                                                                 |
 
-En este se instalarán emuladores de Android para realizar las pruebas, teniendo como principal:
-
-* Emulador de celular Pixel 2 API 29
-
+* Emulador Android Studio: Pixel 2 API 29
 
 ## Posibles herramientas a usar
 * MutApk
 
-
 # Objetivos del proceso de pruebas.
 
-* Generar mutantes con mínimo 4 operadores con MutAPK
+* Generar mutantes de la aplicación a partir de los operadores seleccionados.
+* Listar información de las mutaciones realizadas.
 
 # Niveles y tipos de pruebas
 
-* Nivel: sistema
+* Nivel: aceptación
 * Tipo: E2E
