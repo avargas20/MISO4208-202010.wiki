@@ -10,8 +10,8 @@ Ghost es una solución de gestión de contenidos basado en NodeJS, con multitud 
 
 | Actividad                                                                                         | Tiempo invertido (horas) |
 |---------------------------------------------------------------------------------------------------|--------------------------|
-| Realizar los scripts para pruebas con Cucumber                                                    | 5                        |
-| Desarrollar funcionalidad para generación de datos en la aplicación                               | 9                      |
+| Realizar los scripts para pruebas con Puppeteer                                                   | 5                        |
+| Desarrollar funcionalidad para realizar VRT                                                       | 10                      |
 | Documentación en la wiki                                                                          | 2                        |
 
 ## Infraestructura disponible
@@ -37,18 +37,12 @@ Ghost es una solución de gestión de contenidos basado en NodeJS, con multitud 
 | Gráficos   | Nvidia Geforce                 |
 
 ## Posibles herramientas a usar
-* Cucumber
+* Puppeteer
 
 # Objetivos del proceso de pruebas.
-* Realizar pruebas E2E con generación de datos a las principales funcionalidades de la aplicación.
-* Generar datos con Faker.
+* Realizar pruebas E2E con Puppeteer a las principales funcionalidades de la aplicación.
+* Realizar VRT a partir de los screenshots recolectados en las pruebas.
+* Determinar si la prueba con VRT ha sido exitosa o no.
 
 # Funcionalidades a probar
 
-* Login válido
-* Crear post (borrador)
-* Crear página (borrador)
-* Crear tag (nombre extra largo)
-* Crear tag (Sólo titulo)
-* Editar tag
-* Eliminar tag
