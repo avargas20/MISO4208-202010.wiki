@@ -6,14 +6,13 @@ Ghost es una solución de gestión de contenidos basado en NodeJS, con multitud 
 # Contexto de ejecución del proceso de pruebas
 ## Presupuesto de pruebas
 * **Recurso Humano:** 1 tester.
-* **Tiempo:**
+* **Tiempo:** dedicación semanal.
 
 | Actividad                                                                                         | Tiempo invertido (horas) |
 |---------------------------------------------------------------------------------------------------|--------------------------|
 | Generar mutantes para la aplicación mediante Stryker | 8                        |
 
 ## Infraestructura disponible
-Para las pruebas de esta aplicación se cuenta con un PC de las siguientes características:
 
 * 1 Instancia Amazon EC2 con la aplicación desplegada
 
@@ -26,34 +25,13 @@ Para las pruebas de esta aplicación se cuenta con un PC de las siguientes carac
 | Memoria    | 8 GB 1867 MHz DDR3             |
 | Gráficos   | Intel HD Graphics 6000 1536 MB |
 
-* Computador Windows
-
-| SO         | Windows 10 Home                |
-|------------|--------------------------------|
-| Versión    | Home                           |
-| Procesador | 2,6 GHz Intel Core i7          |
-| Memoria    | 12 GB 1867 MHz DDR3            |
-| Gráficos   | Nvidia Geforce                 |
-
 ## Posibles herramientas a usar
-* Cucumber
+* Stryker
 
 # Objetivos del proceso de pruebas.
-* Aplicar pruebas BDT con Cucumber a las principales funcionalidades de la aplicación.
-* Generación de Datos masivo para pruebas BDT con Cucumber
-
-# Funcionalidades a probar
-Para la aplicación web Ghost se identifican los siguientes grupos de características y escenarios:
-
-### 1. Post 
-Descripción de las pruebas:
-* Crear post (borrador)
-* Crear post (publicado)
-* Eliminar post 
-* Ordenar post por el más reciente
-
-***
+* Realizar pruebas de mutación con Stryker en la aplicación.
+* Listar información de las mutaciones realizadas.
 
 # Niveles y tipos de pruebas
-* Nivel: Sistema
-* Tipo: BDT
+* Nivel: unidad
+* Tipo: Pruebas unitarias
