@@ -36,8 +36,8 @@ Car Report es una aplicación Android que permite administrar los costos de un v
 # Objetivos del proceso de pruebas.
 
 * Realizar pruebas E2E con la herramienta calabash para 15 funcionalidades de la aplicación.
-* Tomar screenshot en los escenarios probados en Calabash para hacer pruebas VRT
-* Identificar posibles fallos en la aplicación.
+* Realizar VRT a partir de los screenshots recolectados en las pruebas.
+* Determinar si la prueba con VRT ha sido exitosa o no.
 
 # Funcionalidades a probar
 
