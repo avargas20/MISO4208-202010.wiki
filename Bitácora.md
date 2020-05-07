@@ -63,7 +63,7 @@ En esta semana se trabajó en mostrar los resultados de las pruebas en la aplica
 4. Imágenes de VRT
 5. Reportes HTML
 
-Se diseñó un modelo para reportar los errores de las aplicaciones.
+Se diseñó plantilla para reporte de errores.
 
 Se hicieron ajustes en el front de la aplicación. 
 
@@ -72,13 +72,18 @@ Se validó en cada worker si el resultado de la prueba fue exitoso o no.
 
 # Semana 12 (20 abril - 26 abril)
 
-En esta semana se implementó la generación de mutantes para aplicaciones Android con MutAPK.
+En esta semana se implementó la generación de mutantes para aplicaciones Android con MutAPK y se definió la estrategia para implementar generación de datos.
 
 Se hicieron ajustes en el front de la aplicación. 
+
+Se realizaron varias reuniones de seguimiento para garantizar el cumplimiento de los entregables del sprint.
 
 
 # Semana 13 (27 abril - 3 mayo)
 
-Esta semana se avanzó con mostrar en la aplicación un resumen de las mutaciones realizadas.
+Esta semana se avanzó en mostrar en la aplicación un resumen de las mutaciones realizadas y se continua con las oportunidades de mejora para la generación de datos.
 
 Se hicieron ajustes en el front de la aplicación. 
+
+Se hace reunión para definir las tareas pendientes en la aplicación y su responsable.
+
