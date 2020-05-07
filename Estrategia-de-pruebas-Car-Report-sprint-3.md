@@ -14,7 +14,8 @@ Car Report es una aplicación Android que permite administrar los costos de un v
 
 
 ## Infraestructura disponible
-Para las pruebas de esta aplicación se cuenta con un PC de las siguientes características:
+
+* Portátil
 
 | Característica      | Descripción                                                                 |
 |---------------------|-----------------------------------------------------------------------------|
@@ -25,21 +26,18 @@ Para las pruebas de esta aplicación se cuenta con un PC de las siguientes carac
 | Memory              | 16384MB RAM                                                                 |
 | Available OS Memory | 16226MB RAM                                                                 |
 
-En este se instalarán emuladores de Android para realizar las pruebas, teniendo como principal:
-
-* Emulador de celular Pixel 2 API 29
+* Emulador Android Studio: Pixel 2 API 29
 
 
 ## Posibles herramientas a usar
 * Calabash
-* Monkeys
+* ADB Android
 
 # Objetivos del proceso de pruebas.
 
 * Realizar pruebas E2E con la herramienta calabash para 15 funcionalidades de la aplicación.
 * Tomar screenshot en los escenarios probados en Calabash para hacer pruebas VRT
 * Identificar posibles fallos en la aplicación.
-* Realizar pruebas aleatorias a través de Monkeys
 
 # Funcionalidades a probar
 
