@@ -11,7 +11,7 @@ En este caso se tendrá en cuenta la aplicación disponible para Android. [Ver r
 
 | Actividad                                                                                         | Tiempo invertido (horas) |
 |---------------------------------------------------------------------------------------------------|--------------------------|
-| Generar mutantes para la aplicación mediante MutApk | 10                        |
+| Generar mutantes para la aplicación mediante MutApk | 8                        |
 
 
 ## Infraestructura disponible
@@ -26,8 +26,7 @@ En este caso se tendrá en cuenta la aplicación disponible para Android. [Ver r
 | Memory              |  16384MB RAM                                                                |
 | Available OS Memory |  16264MB RAM                                                                |
 
-* Emulador de celular Nexus 5 API 26
-
+* Emulador Android Studio: Nexus 5 API 26
 
 ## Posibles herramientas a usar
 
@@ -40,5 +39,5 @@ En este caso se tendrá en cuenta la aplicación disponible para Android. [Ver r
 
 # Niveles y tipos de pruebas
 
-* Nivel: sistema
+* Nivel: aceptación
 * Tipo: E2E
