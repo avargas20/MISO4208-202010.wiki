@@ -7,7 +7,7 @@ Ghost es una solución de gestión de contenidos basado en NodeJS, con multitud 
 
 # Contexto de ejecución del proceso de pruebas
 ## Presupuesto de pruebas
-* **Recurso Humano:** 1 ingeniero de prueba.
+* **Recurso Humano:** 1 tester.
 * **Tiempo:** Los tiempos invertidos y el detalle de cada actividad fueron los siguientes:
 
 | Actividad                                                                                         | Tiempo invertido (horas) |
