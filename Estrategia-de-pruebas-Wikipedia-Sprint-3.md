@@ -9,11 +9,10 @@ En este caso se tendrá en cuenta la aplicación disponible para Android. [Ver r
 * Recurso humano: 1 tester
 * Tiempo: dedicación semanal
 
+
 | Actividad                                                                                         | Tiempo invertido (horas) |
 |---------------------------------------------------------------------------------------------------|--------------------------|
-| Configurar ambiente de desarrollo (Android Studio) y estabilizar aplicación | 3                        |
-| Desarrollar los diferentes escenarios en calabash                                       | 8                        |
-| Encontrar errores en la aplicación                                       | 4                        |
+| Desarrollar los diferentes escenarios en calabash | 8                        |
 | Documentar los resultados                         | 3                        |
 
 
@@ -34,14 +33,13 @@ En este caso se tendrá en cuenta la aplicación disponible para Android. [Ver r
 
 ## Posibles herramientas a usar
 * Calabash
-* Monkeys
+* ADB Android
 
 # Objetivos del proceso de pruebas.
 
 * Realizar pruebas E2E con la herramienta calabash para 15 funcionalidades de la aplicación.
 * Tomar screenshot en los escenarios probados en Calabash para hacer pruebas VRT
 * Identificar posibles fallos en la aplicación.
-* Realizar pruebas aleatorias a través de Monkeys
 
 # Funcionalidades a probar
 Se han identificado los siguientes grupos de características para ser probados en la aplicación:
