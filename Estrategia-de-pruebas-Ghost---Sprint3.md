@@ -46,3 +46,54 @@ Ghost es una solución de gestión de contenidos basado en NodeJS, con multitud 
 
 # Funcionalidades a probar
 
+### 1. Login 
+
+* Login con email inválido
+* Login con contraseña inválida
+* Login sin ingresar datos
+* Login válido
+
+([Ver script](Scripts/Scripts-Puppeteer-Ghost/login.test.js))
+
+***
+
+### 2. Post 
+
+* Crear post (borrador)
+* Crear post (publicado)
+* Eliminar post 
+* Ordenar post por el más reciente
+
+([Ver script](Scripts/Scripts-Puppeteer-Ghost/posts.test.js))
+
+***
+
+### 3. Página 
+
+* Crear página (borrador)
+* Crear página (publicada)
+* Eliminar página 
+* Ordenar página por la más reciente
+
+([Ver script](Scripts/Scripts-Puppeteer-Ghost/pages.test.js))
+
+***
+
+### 4. Tag 
+
+* Crear tag (nombre extra largo)
+* Crear tag (Sólo titulo)
+* Eliminar tag
+* Editar tag (con imagen png)
+
+([Ver script](Scripts/Scripts-Puppeteer-Ghost/tags.test.js))
+
+***
+
+### 5. Filtros 
+
+* Filtrar post por autor
+* Filtrar página por autor
+* Filtrar página por autor
+
+([Ver script](Scripts/Scripts-Puppeteer-Ghost/filter.test.js))
