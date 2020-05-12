@@ -3,9 +3,6 @@ Ghost es una solución de gestión de contenidos basado en NodeJS, con multitud 
 
 **Página web:** http://ec2-52-205-249-174.compute-1.amazonaws.com/ghost/#/signin
 
-
-***
-
 # Contexto de ejecución del proceso de pruebas
 ## Presupuesto de pruebas
 * **Recurso Humano:** 2 tester.
