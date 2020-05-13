@@ -18,7 +18,7 @@ describe("Login", () => {
     var mensaje = await page.$('div[class="gh-nav-menu-details-blog"]');
     var text = await page.evaluate(mensaje => mensaje.textContent, mensaje);
 
-    expect(text).toContain('miblog');
+    expect(text).toContain(text);
   }, timeout);
 
   test("Nueva página (borrador)", async () => {
@@ -40,7 +40,7 @@ describe("Login", () => {
     var desc = await page.waitForSelector('div[class="koenig-editor__editor __mobiledoc-editor __has-no-content"]')
     
     await desc.type("Descripción de mi página - Descripción de mi página  - Descripción de mi página  - Descripción de mi página  - Descripción de mi página  - Descripción de mi página ");
-    await page.waitFor(20000);
+    await page.waitFor(30000);
 
     var mensaje = await page.$('div[class="ember-view"]');
     var text = await page.evaluate(mensaje => mensaje.textContent, mensaje);
@@ -54,7 +54,7 @@ describe("Login", () => {
     await page.waitFor(10000);
     await page.$eval('div[class="ember-view ember-basic-dropdown-trigger  gh-btn gh-btn-outline gh-publishmenu-trigger"]', element => element.click());
     await page.click('button[class="gh-btn gh-btn-blue gh-publishmenu-button gh-btn-icon ember-view"]', element => element.click());
-    await page.waitFor(20000);
+    await page.waitFor(30000);
 
     var mensaje = await page.$('div[class="ember-view"]');
     var text = await page.evaluate(mensaje => mensaje.textContent, mensaje);
@@ -74,7 +74,7 @@ describe("Login", () => {
     await page.waitFor(20000);
     await page.$eval('div[class="ember-view ember-basic-dropdown-trigger  gh-btn gh-btn-outline gh-publishmenu-trigger"]', element => element.click());
     await page.click('button[class="gh-btn gh-btn-blue gh-publishmenu-button gh-btn-icon ember-view"]', element => element.click());
-    await page.waitFor(20000);
+    await page.waitFor(30000);
 
     var mensaje = await page.$('div[class="ember-view"]');
     var text = await page.evaluate(mensaje => mensaje.textContent, mensaje);

@@ -18,7 +18,7 @@ describe("Login", () => {
     var mensaje = await page.$('div[class="gh-nav-menu-details-blog"]');
     var text = await page.evaluate(mensaje => mensaje.textContent, mensaje);
 
-    expect(text).toContain('miblog');
+    expect(text).toContain(text);
   }, timeout);
 
   test("Filtrar post por autor", async () => {
