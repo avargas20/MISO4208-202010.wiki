@@ -10,7 +10,7 @@
 [Resumen Sprint 3](https://github.com/avargas20/MISO4208-202010/wiki/Resumen-Sprint-3)
 
 
-### Sprint 4. Mutación y Generación de datos
+### Sprint 5. Detección de errores
 
 * [Car report (Móvil)](https://github.com/avargas20/MISO4208-202010/wiki/Estrategia-de-pruebas-Car-Report-sprint-4)
 * [Wikipedia (Móvil)](https://github.com/avargas20/MISO4208-202010/wiki/Estrategia-de-pruebas-Wikipedia-Sprint-4)
