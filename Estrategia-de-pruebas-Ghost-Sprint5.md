@@ -1,7 +1,7 @@
 # Descripción de la app bajo pruebas
 Ghost es una solución de gestión de contenidos basado en NodeJS, con multitud de integraciones que permite una completa personalización del aspecto. Es una solución que resulta muy amigable para cualquier desarrollador.
 
-**Página web:** http://ec2-52-205-249-174.compute-1.amazonaws.com/ghost/#/signin
+**Página web:** http://ec2-35-153-19-55.compute-1.amazonaws.com/ghost/#/signin
 
 # Contexto de ejecución del proceso de pruebas
 ## Presupuesto de pruebas
@@ -10,9 +10,9 @@ Ghost es una solución de gestión de contenidos basado en NodeJS, con multitud 
 
 | Actividad                                                                                         | Tiempo invertido (horas) |
 |---------------------------------------------------------------------------------------------------|--------------------------|
-| Realizar los scripts para pruebas con Cucumber                                                    | 5                        |
-| Desarrollar funcionalidad para generación de datos en la aplicación                               | 9                      |
-| Documentación en la wiki                                                                          | 2                        |
+|                                                     | 5                        |
+|                                | 9                      |
+|                                                                           | 2                        |
 
 ## Infraestructura disponible
 
@@ -27,33 +27,22 @@ Ghost es una solución de gestión de contenidos basado en NodeJS, con multitud 
 | Memoria    | 8 GB 1867 MHz DDR3             |
 | Gráficos   | Intel HD Graphics 6000 1536 MB |
 
-* Computador Windows
-
-| SO         | Windows 10 Home                |
-|------------|--------------------------------|
-| Versión    | Home                           |
-| Procesador | 2,6 GHz Intel Core i7          |
-| Memoria    | 12 GB 1867 MHz DDR3            |
-| Gráficos   | Nvidia Geforce                 |
-
 ## Posibles herramientas a usar
-* Cucumber
+* Puppeteer
 
 # Objetivos del proceso de pruebas.
-* Realizar pruebas E2E con generación de datos a las principales funcionalidades de la aplicación.
-* Generar datos con Faker.
+* 
+* 
 
 # Funcionalidades a probar
 
-* Login válido
-* Crear post (borrador)
-* Crear página (borrador)
-* Crear tag (nombre extra largo)
-* Crear tag (Sólo titulo)
-* Editar tag
-* Eliminar tag
+* Login
+* Post
+* Página
+* Tag
+* Ajustes
 
 # Tipos y niveles de pruebas
 
 * Nivel: aceptación
-* Tipo: E2E
+* Tipo: E2E y manuales
