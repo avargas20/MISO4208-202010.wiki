@@ -10,9 +10,9 @@ Ghost es una solución de gestión de contenidos basado en NodeJS, con multitud 
 
 | Actividad                                                                                         | Tiempo invertido (horas) |
 |---------------------------------------------------------------------------------------------------|--------------------------|
-|                                                     | 5                        |
-|                                | 9                      |
-|                                                                           | 2                        |
+|Realizar pruebas manuales                                                     | 5                        |
+|Mejorar scripts para pruebas E2E con Puppeteer                                | 4                      |
+|Documentar hallazgos y Wiki                                                                           | 2                        |
 
 ## Infraestructura disponible
 
@@ -31,16 +31,35 @@ Ghost es una solución de gestión de contenidos basado en NodeJS, con multitud 
 * Puppeteer
 
 # Objetivos del proceso de pruebas.
-* 
-* 
+* Encontrar 30 errores y probar 15 funcionalidades en la aplicación
+* Validar la calidad de la estrategia de pruebas en cuanto 
 
 # Funcionalidades a probar
 
-* Login
-* Post
-* Página
-* Tag
-* Ajustes
+A continuación se detallan las funcionalidades incluidas en este sprint:
+
+Labs
+* Sent test email configuration
+
+Design
+* Upload a theme
+* Activate a theme
+* Update navigation links
+
+General
+* Update publication info
+* Update publication identity
+* Update site meta settings
+* Update social accounts
+* Change password for site
+
+Staff
+* Invite people (administrator, editor, author and contributor roles)
+* Resend invitation
+
+View site
+* Navigate in web site
+* Share site on social networks
 
 # Tipos y niveles de pruebas
 
