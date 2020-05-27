@@ -14,7 +14,7 @@
 
 * [Car report (Móvil)]()
 * [Wikipedia (Móvil)]()
-* [Ghost (Web)](https://github.com/avargas20/MISO4208-202010/wiki/Estrategia-de-pruebas-Ghost-Sprint4)
+* [Ghost (Web)](https://github.com/avargas20/MISO4208-202010/wiki/Estrategia-de-pruebas-Ghost-Sprint5)
 
 
 ***
