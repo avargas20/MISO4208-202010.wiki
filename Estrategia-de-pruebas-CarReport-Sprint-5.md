@@ -47,30 +47,20 @@ En este se instalarán emuladores de Android para realizar las pruebas:
 
 # Funcionalidades a probar
 
-A continuación se detallan las funcionalidades incluidas en este sprint:
+A continuación se detallan las funcionalidades que se probaron en la aplicación a lo largo del semestre, están divididas entre las que se automatizaron y las que se probaron manualmente:
 
-Labs
-* Sent test email configuration
-
-Design
-* Upload a theme
-* Activate a theme
-* Update navigation links
-
-General
-* Update publication info
-* Update publication identity
-* Update site meta settings
-* Update social accounts
-* Change password for site
-
-Staff
-* Invite people (administrator, editor, author and contributor roles)
-* Resend invitation
-
-View site
-* Navigate in web site
-* Share site on social networks
+## Probadas con scripts automatizados
+1. Registrar un vehículo nuevo
+1. Agregar un recordatorio de algún evento con el vehículo 
+1. Agregar un nuevo tipo de combustible
+1. Cambiar ajustes generales
+1. Crear una copia de respaldo de los datos de la aplicación
+1. Eliminar un vehículo creado
+1. Exportar datos de la aplicación en formato .csv
+1. Modificar un vehículo creado
+1. Verificar la pantalla "Acerca de"
+1. Verificar la pantalla de "Ayuda"
+## Probadas manualmente
 
 # Tipos y niveles de pruebas
 
