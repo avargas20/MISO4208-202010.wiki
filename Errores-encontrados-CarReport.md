@@ -1,2 +1,5 @@
 1. [Error por texto sin correcta traducción](Errores/carreport/Error1_textos_sin_correcta_traduccion.pdf)
 1. [Error al ingresar un vehículo con kilometraje inicial demasiado grande](Errores/carreport/Error2-Kilometraje_inicial_demasiado_grande.pdf)
+1. [Error al guardar ingreso con una distancia muy grande](Errores/carreport/Error3-Guardar_un_ingreso_con_una_distancia_muy_grande.pdf)
+1. [Error al guardar gasto con una distancia muy grande](Errores/carreport/Error4-Guardar_un_gasto_con_una_distancia_muy_grande.pdf)
+1. [Error al guardar recarga con una distancia muy grande](Errores/carreport/Error5-Guardar_una_recarga_con_una_distancia_muy_grande.pdf)
