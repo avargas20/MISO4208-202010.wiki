@@ -20,7 +20,9 @@
 ***
 
 ### Errores encontrados
+* [CarReport(Móvil)]()
 * [Wikipedia (Móvil)](https://github.com/avargas20/MISO4208-202010/wiki/Errores-encontrados-Wikipedia)
 * [Ghost (Web)](https://github.com/avargas20/MISO4208-202010/wiki/Errores-encontrados-Ghost)
+
 
 [Formato para reporte de errores](Formatos/formato_reporte_de_errores.docx)
