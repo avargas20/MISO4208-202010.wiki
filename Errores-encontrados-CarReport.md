@@ -1,1 +1,1 @@
-1. [Error por texto sin correcta traducción](Errores/carreport/Error1_textos _sin _correcta_traduccion.pdf)
+1. [Error por texto sin correcta traducción](Errores/carreport/Error1_textos_sin_correcta_traduccion.pdf)
