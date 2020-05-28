@@ -1,38 +1,49 @@
 # Descripción de la app bajo pruebas
-Ghost es una solución de gestión de contenidos basado en NodeJS, con multitud de integraciones que permite una completa personalización del aspecto. Es una solución que resulta muy amigable para cualquier desarrollador.
-
-**Página web:** http://ec2-35-153-19-55.compute-1.amazonaws.com/ghost/#/signin
+Car Report es una aplicación Android que permite administrar los costos de un vehiculo o crear recordatorios basados en el uso de este, como por ejemplo inspecciones periódicas o mantenimientos y presentarlos en reportes amigables. Permite la sincronización con Dropbox y Google Drive.
 
 # Contexto de ejecución del proceso de pruebas
 ## Presupuesto de pruebas
-* **Recurso Humano:** 2 tester.
+* **Recurso Humano:** 1 tester.
 * **Tiempo:** dedicación semanal.
 
-| Actividad                                                                                         | Tiempo invertido (horas) |
-|---------------------------------------------------------------------------------------------------|--------------------------|
-|Realizar pruebas manuales                                                     | 5                        |
-|Mejorar scripts para pruebas E2E con Puppeteer                                | 4                      |
-|Documentar hallazgos y Wiki                                                                           | 2                        |
+
+| Actividad                                                           | Tiempo invertido |
+|---------------------------------------------------------------------|------------------|
+| Realizar pruebas manuales                                           | 5                |
+| Mejorar scripts Calabash de pruebas E2E                             | 4                |
+| Documentar hallazgos Wiki                                           | 2                |
+| Ejecutar scripts de pruebas automatizadas contra la apliacion       | 5                |
+| Ejecutar scripts de pruebas automatizadas contra un set de mutantes | 5                |
 
 ## Infraestructura disponible
 
-* 1 Instancia Amazon EC2 con la aplicación desplegada
+Para las pruebas de esta aplicación se cuenta con un PC de las siguientes características:
 
-* 1 Computador IMac
+| Característica      | Descripción                                                                 |
+|---------------------|-----------------------------------------------------------------------------|
+| Operating System    | Windows 10 Home 64-bit (10.0, Build 18363) (18362.19h1_release.190318-1202) |
+| System Model        | Predator PH315-51                                                           |
+| BIOS                | V1.19 (type: UEFI)                                                          |
+| Processor           | Intel(R) Core(TM) i7-8750H CPU @ 2.20GHz (12 CPUs), ~2.2GHz                 |
+| Memory              | 16384MB RAM                                                                 |
+| Available OS Memory | 16226MB RAM                                                                 |
 
-| SO         | macOS Mojave                   |
-|------------|--------------------------------|
-| Versión    | 10.14.6                        |
-| Procesador | 1,6 GHz Intel Core i5          |
-| Memoria    | 8 GB 1867 MHz DDR3             |
-| Gráficos   | Intel HD Graphics 6000 1536 MB |
+En este se instalarán emuladores de Android para realizar las pruebas:
 
-## Posibles herramientas a usar
-* Puppeteer
+* Emulador de celular Pixel 2 API 29
+* Emulador de celular Pixel 2 API 22
+* Emulador de celular Nexus 5 API 29
+* Emulador de celular Nexus S API 28
+
+## Herramientas a usar
+* Calabash for Android
+* Android Studio
+* MuteAPK
+
 
 # Objetivos del proceso de pruebas.
 * Encontrar 30 errores y probar 15 funcionalidades en la aplicación
-* Validar la calidad de la estrategia de pruebas en cuanto 
+* Validar la calidad de la estrategia de pruebas 
 
 # Funcionalidades a probar
 
