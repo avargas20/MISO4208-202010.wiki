@@ -50,6 +50,7 @@ En este se instalarán emuladores de Android para realizar las pruebas:
 A continuación se detallan las funcionalidades que se probaron en la aplicación a lo largo del semestre, están divididas entre las que se automatizaron y las que se probaron manualmente:
 
 ## Probadas con scripts automatizados
+
 1. Registrar un vehículo nuevo
 1. Agregar un recordatorio de algún evento con el vehículo 
 1. Agregar un nuevo tipo de combustible
@@ -60,7 +61,13 @@ A continuación se detallan las funcionalidades que se probaron en la aplicació
 1. Modificar un vehículo creado
 1. Verificar la pantalla "Acerca de"
 1. Verificar la pantalla de "Ayuda"
+
 ## Probadas manualmente
+
+1. Agregar "otro ingreso"
+1. Agregar "Gastos"
+1. Agregar "Recargas"
+1. Verificar gráficas de datos
 
 # Tipos y niveles de pruebas
 
