@@ -1,1 +1,2 @@
 1. [Error por texto sin correcta traducción](Errores/carreport/Error1_textos_sin_correcta_traduccion.pdf)
+1. [Error al ingresar un vehículo con kilometraje inicial demasiado grande](Error2-Kilometraje_inicial_demasiado_grande.pdf)
