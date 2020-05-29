@@ -64,7 +64,7 @@ A continuación se detallan las funcionalidades que se probaron en la aplicació
 
 ## Probadas manualmente
 
-1. Agregar "otro ingreso"
+1. Agregar "Otros ingresos"
 1. Agregar "Gastos"
 1. Agregar "Recargas"
 1. Verificar gráficas de datos
@@ -73,3 +73,23 @@ A continuación se detallan las funcionalidades que se probaron en la aplicació
 
 * Nivel: aceptación
 * Tipo: E2E y manuales
+
+# Calidad de la set de pruebas
+
+Para verificar la calidad de los scripts construidos, se creó un set de mutación con 20 mutantes y se corrió el set de scripts creados contra ese set de mutación, lo que arrojó los siguientes resultados:
+
+## Operadores seleccionados para el set de mutación:
+
+* ActivityNotDefined
+* DifferentActivityIntentDefinition
+* InvalidActivityName
+* InvalidKeyIntentPutExtra
+* InvalidLabel
+* NullIntent
+* NullValueIntentPutExtra
+* WrongMainActivity
+* MissingPermissionManifest
+* WrongStringResource
+
+Al correr los scripts de las pruebas se lograron dar de baja 12 de los 20 mutantes generados.
+Gracias al análisis posterior de los mutantes vivos, se pudieron identificar fácilmente algunas funcionalidades que hacían falta probar y eran faciles de implementar de manera automatizada con calabash.
