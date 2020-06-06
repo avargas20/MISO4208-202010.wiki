@@ -65,6 +65,11 @@ A continuación se detallan las funcionalidades que se probaron en la aplicació
 8. Configuración
 9. Ediciones sugeridas
 
+## Probadas manualmente:
+1. Ir a la página del archivo de una imágen
+2. Instalar wikipedia en una versión de android 4.0
+
+
 # Tipos y niveles de pruebas
 
 * Nivel: aceptación
