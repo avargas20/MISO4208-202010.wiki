@@ -1,16 +1,8 @@
-# Error 1. Crear nueva lista desde artículo consultado
+1. [Crear nueva lista desde artículo consultado](Errores/wikipedia/error1-crear-lista.pdf)
+2. [Llenar el input de búsqueda con gran cantidad de números](Errores/wikipedia/error2-input-busqueda.pdf)
+3. [Quitar internet](Errores/wikipedia/error3-sin-internet.pdf)
+4. [Ir a la página del archivo](Errores/wikipedia/error4-pag-inicio-imagen.pdf)
+4. [Instalar en versión 4.0 de android](Errores/wikipedia/error5-instalacion-android4.pdf)
 
-El error encontrado en Wikipedia se genera cuando queremos crear una nueva lista desde la pantalla de un artículo. 
 
-Los pasos para replicar el error son:
 
-1. Se consulta cualquier artículo de nuestro interés
-2. Oprimimos el botón de guardar en una lista
-3. Nos aparece una nueva ventana y oprimimos el botón de crear nueva
-4. Aparece el error
-
-A continuación se generó un gif mostrando el error:
-
-[[imagenes/wikipedia/wikipedia-error-1.gif]]
-
-Bug reportado en Jira: [seguir enlace](https://miso4208.atlassian.net/browse/PG6-1?atlOrigin=eyJpIjoiY2UzNzI0NTk2YTJkNDBlNzk0ZDAyMzc4N2IwMjkwMTMiLCJwIjoiaiJ9)

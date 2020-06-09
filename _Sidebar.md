@@ -13,7 +13,7 @@
 ### Sprint 5. Detección de errores
 
 * [Car report (Móvil)](https://github.com/avargas20/MISO4208-202010/wiki/Estrategia-de-pruebas-CarReport-Sprint-5)
-* [Wikipedia (Móvil)]()
+* [Wikipedia (Móvil)](https://github.com/avargas20/MISO4208-202010/wiki/Estrategia-de-pruebas-Wikipedia-sprint-5)
 * [Ghost (Web)](https://github.com/avargas20/MISO4208-202010/wiki/Estrategia-de-pruebas-Ghost-Sprint5)
 
 
